@@ -1,0 +1,76 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+:root {
+  --bg: #0E1320;
+  --panel: #171E2E;
+  --ink: #F4F1EA;
+  --muted: #9AA3B5;
+  --accent: #FFD25A;
+  --accent2: #6EE7C8;
+  --line: #2A3347;
+}
+html, body { width: 1080px; height: 1350px; }
+body {
+  font-family: "Noto Sans CJK TC", "Noto Sans TC", sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  overflow: hidden;
+}
+.slide {
+  position: relative;
+  width: 1080px; height: 1350px;
+  padding: 96px 88px 0;
+  display: flex; flex-direction: column;
+  background:
+    radial-gradient(900px 600px at 110% -10%, rgba(255,210,90,.10), transparent 60%),
+    radial-gradient(800px 600px at -20% 110%, rgba(110,231,200,.08), transparent 60%),
+    var(--bg);
+}
+/* header bar */
+.top { display: flex; justify-content: space-between; align-items: center;
+  font-size: 28px; color: var(--muted); letter-spacing: 2px; }
+.top .brand { color: var(--accent); font-weight: 700; letter-spacing: 4px; }
+.page { font-variant-numeric: tabular-nums; }
+
+/* footer */
+.foot { position: absolute; left: 88px; right: 88px; bottom: 64px;
+  display: flex; justify-content: space-between; align-items: center;
+  font-size: 26px; color: var(--muted); border-top: 2px solid var(--line); padding-top: 28px; }
+.foot .handle { color: var(--ink); font-weight: 700; letter-spacing: 1px; }
+.foot .src { max-width: 620px; }
+
+/* cover */
+.cover .kicker { margin-top: 120px; display: inline-block; align-self: flex-start;
+  background: var(--accent); color: var(--bg); font-weight: 900;
+  font-size: 40px; padding: 12px 28px; border-radius: 12px; letter-spacing: 4px; }
+.cover h1 { margin-top: 48px; font-size: 120px; line-height: 1.18; font-weight: 900; white-space: pre-line; }
+.cover .sub { margin-top: 36px; font-size: 44px; color: var(--accent2); font-weight: 700; }
+.cover ul { margin-top: 72px; list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.cover li { background: var(--panel); border: 2px solid var(--line); border-radius: 18px;
+  padding: 26px 28px; font-size: 34px; font-weight: 700; }
+.cover li::before { content: "▸ "; color: var(--accent); }
+.cover .swipe { position: absolute; right: 88px; bottom: 150px; font-size: 32px; color: var(--accent); font-weight: 700; }
+
+/* news */
+.news .num { margin-top: 70px; display: flex; align-items: center; gap: 24px; }
+.news .num b { font-size: 120px; font-weight: 900; color: var(--accent); line-height: 1; font-variant-numeric: tabular-nums; }
+.news .tag { font-size: 32px; font-weight: 700; color: var(--accent2);
+  border: 2px solid var(--accent2); border-radius: 999px; padding: 8px 26px; }
+.news h2 { margin-top: 40px; font-size: 92px; line-height: 1.2; font-weight: 900; white-space: pre-line; }
+.news .body { margin-top: 48px; font-size: 42px; line-height: 1.65; color: #DCD8CF; }
+.news .why { margin-top: auto; margin-bottom: 200px; background: var(--panel);
+  border-left: 10px solid var(--accent); border-radius: 0 20px 20px 0; padding: 36px 40px; }
+.news .why .label { font-size: 30px; font-weight: 900; color: var(--accent); letter-spacing: 2px; }
+.news .why p { margin-top: 14px; font-size: 40px; line-height: 1.55; font-weight: 700; }
+
+/* outro */
+.outro h2 { margin-top: 100px; font-size: 56px; color: var(--accent); font-weight: 900; white-space: pre-line; line-height: 1.25; }
+.outro .line { margin-top: 36px; font-size: 80px; line-height: 1.3; font-weight: 900; white-space: pre-line; }
+.outro ol { margin-top: 64px; list-style: none; counter-reset: p; }
+.outro li { counter-increment: p; font-size: 38px; line-height: 1.5; padding: 22px 0;
+  border-bottom: 2px solid var(--line); display: flex; gap: 22px; }
+.outro li::before { content: counter(p); color: var(--bg); background: var(--accent2);
+  font-weight: 900; border-radius: 50%; width: 52px; height: 52px; flex: none;
+  display: flex; align-items: center; justify-content: center; font-size: 30px; }
+.outro .cta { margin-top: auto; margin-bottom: 190px; text-align: center; background: var(--accent); color: var(--bg);
+  border-radius: 20px; padding: 34px; font-size: 46px; font-weight: 900; }
+.outro .cta small { display: block; font-size: 32px; font-weight: 700; margin-top: 6px; }
