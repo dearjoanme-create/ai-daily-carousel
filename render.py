@@ -22,7 +22,7 @@ def page(body: str, data: dict, n: int, total: int, src: str = "") -> str:
     return f"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}</style></head>
 <body>{body.replace("__TOP__", f'''<div class="top"><span class="brand">AI 每日白話</span>
 <span class="page">{data["date"]} · {n:02d}/{total}</span></div>''')}
-<div class="foot"><span class="src">{esc(src)}</span><span class="handle">@{esc(data["handle"])}</span></div>
+<div class="foot"><span class="src">{esc(src)}</span></div>
 </body></html>"""
 
 
@@ -54,7 +54,7 @@ def build_pages(data: dict) -> list[str]:
 <h2>{esc(o["title"])}</h2>
 <div class="line">{esc(o["line"])}</div>
 <ol>{pts}</ol>
-<div class="cta">追蹤 @{esc(data["handle"])}<small>{esc(o["cta"])}</small></div>
+<div class="cta">{esc(o["cta"])}</div>
 </div>""", data, total, total))
     return pages
 

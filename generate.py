@@ -18,7 +18,6 @@ from google.genai import types
 ROOT = Path(__file__).parent
 TW = timezone(timedelta(hours=8))
 MODEL = os.environ.get("GEMINI_MODEL") or "gemini-3.6-flash"
-HANDLE = "hello20272829"
 
 client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
 
@@ -45,7 +44,7 @@ SCHEMA_HINT = """
   "outro": {"title": "今天重點\\n一句話",
             "line": "一句總結，兩行，用 \\n 分行，每行最多 10 字",
             "points": [3 點，每點最多 20 字],
-            "cta": "每天一篇，追蹤不漏接"},
+            "cta": "追蹤我，每天一篇 AI 白話"},
   "caption": "Threads 貼文文案：開頭一句吸引人的話 + 8 則標題清單（①②…）+ 一句邀請留言的問題 + 5 個 hashtag，全長不超過 450 字"
 }
 url 欄位放該則新聞的原始報導網址（從搜尋結果來，不要編造）。
@@ -108,7 +107,6 @@ def write(today: datetime, notes: str) -> dict:
 {SCHEMA_HINT}"""
     data = parse_json(ask(prompt).text)
     data["date"] = today.strftime("%Y.%m.%d")
-    data["handle"] = HANDLE
     if len(data.get("news", [])) != 8:
         raise ValueError(f"新聞數量應為 8 則，實際 {len(data.get('news', []))} 則")
     return data
@@ -122,7 +120,7 @@ def shorten(data: dict, pages: list[int]) -> dict:
 
 {json.dumps(data, ensure_ascii=False)}"""
     new = parse_json(ask(prompt).text)
-    new["date"], new["handle"] = data["date"], data["handle"]
+    new["date"] = data["date"]
     return new
 
 
