@@ -1,7 +1,7 @@
 """把每日內容 JSON 轉成 10 張 1080x1350 的 PNG 和貼文文案。
 
 用法：python render.py content/2026-12-10.json
-輸出：output/2026-12-10/01.png ~ 10.png、caption.txt
+輸出：output/2026-12-10/01.jpg ~ 10.jpg、caption.txt
 """
 import html
 import json
@@ -77,6 +77,8 @@ def main(path: str) -> None:
     data = json.loads(Path(path).read_text(encoding="utf-8"))
     out = ROOT / "output" / Path(path).stem
     out.mkdir(parents=True, exist_ok=True)
+    for old in out.glob("*.png"):
+        old.unlink()
     pages = build_pages(data)
     with sync_playwright() as p:
         browser = p.chromium.launch()
@@ -91,7 +93,7 @@ def main(path: str) -> None:
             }""")
             if overflow:
                 problems.append(i)
-            tab.screenshot(path=str(out / f"{i:02d}.png"))
+            tab.screenshot(path=str(out / f"{i:02d}.jpg"), type="jpeg", quality=85)
         browser.close()
     (out / "caption.txt").write_text(data["caption"], encoding="utf-8")
     write_review(data, out)

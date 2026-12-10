@@ -6,12 +6,18 @@
 
 1. **06:17（台灣時間）** GitHub Actions 自動執行
 2. Gemini 用 Google 搜尋蒐集過去 24 小時的 AI 新聞，挑 8 則寫成繁體中文白話內容
-3. 用固定版型輸出 10 張 1080×1350 的 PNG（字太長會自動請 Gemini 改短再重出）
-4. 上傳到 goodnightstory.co@gmail.com 的 Google Drive「AI 每日圖文」資料夾，一天一個子資料夾：
-   - `01.png` ~ `10.png`：圖片
+3. 用固定版型輸出 10 張 1080×1350 的高品質 JPG（字太長會自動請 Gemini 改短再重出）
+4. 存到 `output/日期/`，同時複製一份到 `output/latest/`（固定連結，永遠是最新一期）：
+   - `01.jpg` ~ `10.jpg`：圖片
    - `caption.txt`：Threads 貼文文案
    - `review.txt`：審核清單（每則新聞的原始連結）
 5. 你審核後，請 Muse 發到 Threads
+
+**最新一期固定連結：** https://github.com/dearjoanme-create/ai-daily-carousel/tree/main/output/latest
+
+舊的日期資料夾會一直保留。
+
+（選用）若之後設定了 Google Drive 金鑰（見下方設定二），也會同時上傳一份到 Drive。
 
 也可以隨時到 **Actions → 每日 AI 圖文 → Run workflow** 手動執行一次。
 

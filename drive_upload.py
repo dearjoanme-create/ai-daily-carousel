@@ -35,7 +35,7 @@ def main(folder: str) -> None:
         fields="id, webViewLink",
     ).execute()
     for f in sorted(src.iterdir()):
-        mime = "image/png" if f.suffix == ".png" else "text/plain"
+        mime = "image/jpeg" if f.suffix == ".jpg" else "text/plain"
         drive.files().create(
             body={"name": f.name, "parents": [sub["id"]]},
             media_body=MediaFileUpload(str(f), mimetype=mime),
