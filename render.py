@@ -11,6 +11,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).parent
+HANDLE = "hello20272829"  # 只放在圖片右下角，不寫進貼文文案
 CSS = (ROOT / "templates" / "style.css").read_text(encoding="utf-8")
 
 
@@ -22,7 +23,7 @@ def page(body: str, data: dict, n: int, total: int, src: str = "") -> str:
     return f"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}</style></head>
 <body>{body.replace("__TOP__", f'''<div class="top"><span class="brand">AI 每日白話</span>
 <span class="page">{data["date"]} · {n:02d}/{total}</span></div>''')}
-<div class="foot"><span class="src">{esc(src)}</span></div>
+<div class="foot"><span class="src">{esc(src)}</span><span class="handle">@{HANDLE}</span></div>
 </body></html>"""
 
 
