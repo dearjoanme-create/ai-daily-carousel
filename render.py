@@ -59,6 +59,20 @@ def build_pages(data: dict) -> list[str]:
     return pages
 
 
+def write_review(data: dict, out: Path) -> None:
+    """給本人審核用：每則新聞的原始連結，方便點開核對。"""
+    lines = [f"# {data['date']} 審核清單", "", "## 每則新聞的原始報導", ""]
+    for i, n in enumerate(data["news"], start=1):
+        title = n["title"].replace("\n", "")
+        lines.append(f"{i + 1:02d}. {title}（{n['source']}）")
+        lines.append(f"    {n.get('url') or '（沒有附網址，請自行確認）'}")
+    if data.get("search_sources"):
+        lines += ["", "## Gemini 搜尋時參考的網頁", ""]
+        lines += [f"- {s['title']}: {s['url']}" for s in data["search_sources"]]
+    lines += ["", "## 貼文文案", "", data["caption"]]
+    (out / "review.txt").write_text("\n".join(lines), encoding="utf-8")
+
+
 def main(path: str) -> None:
     data = json.loads(Path(path).read_text(encoding="utf-8"))
     out = ROOT / "output" / Path(path).stem
@@ -80,9 +94,11 @@ def main(path: str) -> None:
             tab.screenshot(path=str(out / f"{i:02d}.png"))
         browser.close()
     (out / "caption.txt").write_text(data["caption"], encoding="utf-8")
+    write_review(data, out)
     print(f"完成：{out}（{len(pages)} 張）")
     if problems:
         print(f"警告：第 {problems} 張文字超出版面，請縮短內容")
+        print("OVERFLOW:" + ",".join(map(str, problems)))
         sys.exit(1)
 
 
