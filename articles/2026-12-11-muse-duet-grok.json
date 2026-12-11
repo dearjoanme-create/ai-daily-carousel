@@ -1,0 +1,256 @@
+{
+  "title": "三大 AI 代理完整比較：哪款最適合你？",
+  "source_url": "",
+  "slides": [
+    {
+      "type": "cover",
+      "badge": "2026 最新評測",
+      "title": "三大 AI 代理\n該選哪一個？",
+      "sub": "Meta Muse、Claude Duet、Grok Bot 完整比較",
+      "chips": [
+        "免費生活購物",
+        "工作主動助理",
+        "團隊自動化"
+      ]
+    },
+    {
+      "type": "list",
+      "label": "概念解析",
+      "title": "不只聊天！\n什麼是 AI 代理",
+      "items": [
+        {
+          "title": "獨立雲端電腦",
+          "desc": "有自己的雲端電腦與瀏覽器，可主動操作 App"
+        },
+        {
+          "title": "背景自動執行",
+          "desc": "關掉電腦或手機後，會在背景繼續完成任務"
+        },
+        {
+          "title": "重要動作先問",
+          "desc": "遇到付款、寄信等關鍵動作時，會先詢問許可"
+        }
+      ],
+      "note": "所有動作以使用者授權為前提",
+      "source": "各大官方資料"
+    },
+    {
+      "type": "groups",
+      "label": "台灣在地",
+      "title": "Meta Muse\n在地生活串接",
+      "groups": [
+        {
+          "name": "電商平台",
+          "items": [
+            "momo",
+            "PChome",
+            "蝦皮購物",
+            "91APP",
+            "華碩"
+          ]
+        },
+        {
+          "name": "旅遊出行",
+          "items": [
+            "長榮航空",
+            "Agoda",
+            "KKday",
+            "Klook"
+          ]
+        },
+        {
+          "name": "美食預約",
+          "items": [
+            "FunNow",
+            "inline"
+          ]
+        }
+      ],
+      "note": "免 VPN，部分服務將陸續上線",
+      "source": "Meta 官方 / 聯合報"
+    },
+    {
+      "type": "compare",
+      "label": "方案比較",
+      "title": "三大 AI 代理\n價格方案比較",
+      "cards": [
+        {
+          "name": "Muse",
+          "prefix": "免費版",
+          "value": "NT$0",
+          "unit": "／月",
+          "desc": "可使用大部分功能"
+        },
+        {
+          "name": "Duet",
+          "prefix": "含於付費",
+          "value": "Pro 方案",
+          "unit": "起",
+          "desc": "無免費版吃用量"
+        },
+        {
+          "name": "Grok",
+          "prefix": "需要訂閱",
+          "value": "US$30",
+          "unit": "起／月",
+          "desc": "Premium以上可用"
+        }
+      ],
+      "notes": [
+        "Muse 強力約 NT$650、極致約 NT$3,300",
+        "Duet 包含於 Claude 付費方案中",
+        "Grok Bot 無免費方案，額度按週計算"
+      ],
+      "source": "各大官方資料"
+    },
+    {
+      "type": "list",
+      "label": "工作必備",
+      "title": "Claude Duet\n工作主動助理",
+      "items": [
+        {
+          "title": "主動晨間簡報",
+          "desc": "每天早上整理重點簡報，盯緊信箱與行事曆"
+        },
+        {
+          "title": "串接數千工具",
+          "desc": "用 Opus 5.5，能連 6000+ 工具與外掛"
+        },
+        {
+          "title": "協助處理工作",
+          "desc": "幫忙寫信、整理行程、做簡報與財務預測"
+        }
+      ],
+      "note": "預設不買賣股票或轉帳，保護隱私",
+      "source": "Anthropic 部落格"
+    },
+    {
+      "type": "list",
+      "label": "團隊自動化",
+      "title": "Grok Bot\n打造 AI 團隊",
+      "items": [
+        {
+          "title": "自訂多個 Bot",
+          "desc": "建立有名字與職位的 Bot，共用雲端電腦"
+        },
+        {
+          "title": "示範即可學習",
+          "desc": "Teach a task 錄下 10 分鐘操作即學會技能"
+        },
+        {
+          "title": "串接通訊軟體",
+          "desc": "支援 Slack 與 Teams，可設定每天自動執行"
+        }
+      ],
+      "note": "用量為每週總額度，11 月額度有所縮減",
+      "source": "xAI 官方 / Taskade"
+    },
+    {
+      "type": "groups",
+      "label": "支援平台",
+      "title": "各大 AI 代理\n支援裝置一覽",
+      "groups": [
+        {
+          "name": "Muse",
+          "items": [
+            "iOS",
+            "Android",
+            "網頁",
+            "Mac",
+            "WhatsApp"
+          ]
+        },
+        {
+          "name": "Duet",
+          "items": [
+            "iOS",
+            "Android",
+            "網頁"
+          ]
+        },
+        {
+          "name": "Grok",
+          "items": [
+            "Mac",
+            "Windows",
+            "Linux",
+            "iOS",
+            "Android"
+          ]
+        }
+      ],
+      "note": "Meta Muse 台灣上線且無需 VPN",
+      "source": "各大官方資料"
+    },
+    {
+      "type": "compare",
+      "label": "限制比一比",
+      "title": "各款 AI 代理\n主要限制比較",
+      "cards": [
+        {
+          "name": "Muse",
+          "prefix": "台灣版",
+          "value": "需自行結帳",
+          "unit": "",
+          "desc": "無法直接代打電話"
+        },
+        {
+          "name": "Duet",
+          "prefix": "直接付款",
+          "value": "僅限美國",
+          "unit": "",
+          "desc": "不執行股票與轉帳"
+        },
+        {
+          "name": "Grok",
+          "prefix": "代打電話",
+          "value": "僅限美國",
+          "unit": "",
+          "desc": "每週用量有限額"
+        }
+      ],
+      "notes": [
+        "Meta Muse 在台灣需手動完成最後付款",
+        "Claude Duet 寄信或付款前會再次確認",
+        "Grok Bot 代打電話功能目前僅在美國開放"
+      ],
+      "source": "各大官方資料"
+    },
+    {
+      "type": "examples",
+      "label": "抉擇指南",
+      "title": "一秒看懂\n你該選哪一個",
+      "items": [
+        {
+          "title": "想免費省錢",
+          "quote": "選 Meta Muse，生活購物與預訂超方便"
+        },
+        {
+          "title": "上班族必備",
+          "quote": "選 Claude Duet，主動幫忙盯信箱行程"
+        },
+        {
+          "title": "團隊自動化",
+          "quote": "選 Grok Bot，建一整組 AI 代理分工"
+        }
+      ],
+      "note": "工具更新迅速，請以各官方 App 為準",
+      "source": "TechInsider"
+    },
+    {
+      "type": "outro",
+      "title": "選擇最適合你的\nAI 代理助理",
+      "points": [
+        "生活比價訂位選 Meta Muse",
+        "工作主動提醒選 Claude Duet",
+        "團隊分工自動選 Grok Bot"
+      ],
+      "cta": "收藏起來，需要時隨時查看！"
+    }
+  ],
+  "caption": "【2026 最新】AI 不再只會聊天，連雲端電腦與瀏覽器都能幫你開！Meta Muse、Claude Duet 與 Grok Bot 三大「AI 代理」正式開打，到底該選哪一個？\n\n重點一次看：\n📍 Meta Muse：生活購物預訂神器，台灣在地串接 momo、長榮等 11 家廠商，免費版就好用！\n📍 Claude Duet：上班族必備主動助理，採用 Opus 5.5 模型，晨間簡報與信箱行程一手包辦。\n📍 Grok Bot：團隊自動化首選，錄下操作 10 分鐘即學會，還能自訂多位 Bot 共用雲端電腦分工。\n\n你現在最想用哪一台 AI 代理幫你處理日常雜事呢？歡迎在下面留言分享！\n\n#AIAgent #MetaMuse #ClaudeDuet #GrokBot #科技新知",
+  "warnings": [
+    "資料皆取自 2026 年 12 月官方及媒體報導；Claude Duet 台灣是否在 150 多個國家開放名單內需以各用戶 App 顯示為準。"
+  ],
+  "search_sources": []
+}
