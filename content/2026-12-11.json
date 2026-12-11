@@ -1,0 +1,181 @@
+{
+  "cover": {
+    "kicker": "AI 每日白話",
+    "title": "今天 AI 圈\n發生了什麼事？",
+    "sub": "8 則新聞，用白話一次看懂",
+    "items": [
+      "Google 推 AI 眼鏡",
+      "ChatGPT 升級即時語音",
+      "台積電單月營收創新高",
+      "ChatGPT 查一次吃多少電"
+    ]
+  },
+  "news": [
+    {
+      "tag": "AI 產品",
+      "title": "Google 發布\nAI 智慧眼鏡",
+      "body": "Google 與三星及時尚品牌合作發布 AI 眼鏡。搭載 Android XR 系統與 Gemini AI，免拿手機就能辨識物體、即時導航與翻譯。",
+      "why": "以後出國旅遊或導航，眼睛看著就能即時翻譯與帶路。",
+      "source": "CNN Business",
+      "url": "https://edition.cnn.com/2026/12/10/tech/google-ai-glasses-meta/index.html"
+    },
+    {
+      "tag": "AI 功能",
+      "title": "ChatGPT語音\n全面升級即時對話",
+      "body": "OpenAI 停用舊版語音。全球用戶全面升級為極低延遲、能隨時講話打斷的 Live Voice 即時對話模式。",
+      "why": "跟 AI 用講的更像真人交流，想插話隨時能插話。",
+      "source": "TechRadar",
+      "url": "https://www.techradar.com/computing/artificial-intelligence/openai-retires-chatgpt-standard-and-advanced-voice-tomorrow-here-is-everything-you-need-to-know"
+    },
+    {
+      "tag": "產業動態",
+      "title": "輝達親自抽查\n防高階晶片走私",
+      "body": "輝達執行長黃仁勳宣佈，公司將保留提供給區域雲端服務商的整機系統所有權，並派員實體抽查，確保晶片未被走私至受管制的國家。",
+      "why": "顯示美國對 AI 晶片出口管制越拉越緊，輝達必須自保。",
+      "source": "Bloomberg / 日本時報",
+      "url": "https://www.japantimes.co.jp/business/2026/12/11/companies/nvidia-huang-control-ai-chips-smuggling/"
+    },
+    {
+      "tag": "AI 巨頭",
+      "title": "Anthropic創辦人\n獲選年度風雲人物",
+      "body": "《TIME 時代雜誌》選出 Claude 開發商 Anthropic 執行長 Dario Amodei 為 2026 年度風雲人物，肯定他推動 AI 技術並警示風險。",
+      "why": "代表推動 AI 安全與技術突破的領袖受到全球高度重視。",
+      "source": "衛報",
+      "url": "https://www.theguardian.com/technology/2026/dec/10/anthropic-ceo-dario-amodei-time-person-of-the-year"
+    },
+    {
+      "tag": "台灣半導體",
+      "title": "台積電11月營收\n大增超過六成",
+      "body": "台積電公佈 11 月營收達 5,619 億元台幣，同比暴增 63.5%。前 11 個月累計達 5.05 兆台幣，顯示 AI 晶片需求依舊極為火熱。",
+      "why": "台灣半導體供應鏈依舊是全球 AI 發展的最核心心臟。",
+      "source": "路透社",
+      "url": "https://www.investing.com/news/stock-market-news/tsmcs-november-revenue-jumps-635-yy-on-ai-demand-3770678"
+    },
+    {
+      "tag": "資訊安全",
+      "title": "AI驅動駭客攻擊\n美7州失業系統停擺",
+      "body": "美國爆發大規模 AI 網路攻擊，至少 17 州失業保險網站遭偽造申請衝擊，其中 7 州被迫直接關閉系統，民眾暫無法領津貼。",
+      "why": "AI 讓自動化駭客攻擊成本極低，衝擊一般人的社會福利。",
+      "source": "Eurasia Review",
+      "url": "https://www.eurasiareview.com/11122026-at-least-17-state-unemployment-systems-hit-by-ai-cyberattacks/"
+    },
+    {
+      "tag": "AI 冷知識",
+      "title": "ChatGPT查一次\n要用多少電？",
+      "body": "OpenAI 首次公開能耗報告，ChatGPT 每次查詢中位數耗電約 2.9 瓦時，相當於看 2 分鐘電視。這是 AI 巨頭首次揭露對話碳足跡。",
+      "why": "讓大家知道每次跟 AI 對話背後消耗的能源到底有多少。",
+      "source": "Latitude Media",
+      "url": "https://www.latitudemedia.com/news/openais-energy-disclosure-is-a-mixed-bag"
+    },
+    {
+      "tag": "社會現象",
+      "title": "OpenAI聯手對手\n捐款蓋平價住宅",
+      "body": "回應科技業拉高房價爭議，OpenAI 與 Anthropic 罕見聯手籌措 2.4 億美元基金，為舊金山提供 2,500 戶平價與老人住宅貸款。",
+      "why": "AI 巨頭試圖回饋在地社群，減緩科技發展帶來的房價衝擊。",
+      "source": "Mission Local",
+      "url": "https://missionlocal.org/2026/12/openai-anthropic-announce-240-million-s-f-housing-fund/"
+    }
+  ],
+  "outro": {
+    "title": "今天重點\n一句話",
+    "line": "AI 不只影響螢幕\n更深入實體生活",
+    "points": [
+      "硬體與語音升級，讓 AI 隨時隨地走入日常生活",
+      "晶片需求狂飆，帶動台積電營收再次寫下新高",
+      "安全與能耗顯現，AI 巨頭開始承擔社會責任"
+    ],
+    "cta": "追蹤我，每天一篇 AI 白話"
+  },
+  "caption": "今天 AI 圈超級熱鬧！從戴在眼睛上的智慧眼鏡、ChatGPT 語音全面升級，到台積電單月營收大爆發，一次幫你整理好最值得關注的 8 件大事件！\n\n① Google 正式發表 Gemini AI 智慧眼鏡\n② ChatGPT 全面換上 Live Voice 即時語音\n③ 輝達將實施實體抽查，防止高階 AI 晶片走私\n④ Anthropic 執行長獲選 TIME 年度風雲人物\n⑤ 台積電 11 月營收突破 5,600 億暴增 63%\n⑥ AI 駭客攻擊美國失業系統，7 州被迫下線\n⑦ OpenAI 揭露：ChatGPT 查一次平均耗電 2.9 瓦時\n⑧ OpenAI 與 Anthropic 聯手注資蓋平價住宅\n\n那一件 AI 新聞最讓你感到震撼或期待？歡迎在下面留言分享討論！\n\n#AI新聞 #科技趨勢 #台積電 #ChatGPT #GoogleAI",
+  "date": "2026.12.11",
+  "search_sources": [
+    {
+      "title": "cnn.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0fZeoaENRxWqPFaMq1mDTeXbFYT1wnSoklXumPx6WDFpHHS9GhTLiSjVaaKgi5cy1xFqqO0RLSb3QAcOB5ykrGQKumHrMdhBzBTq1UUvgrpbnM3zAfaHcCOkiaqi9ldJFdHfFCYgR1ZrcJBD4TfXrZA=="
+    },
+    {
+      "title": "emergent.sh",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzudNZzoCza1knO7TXB6Z4Ck9ePyduOo6ZysfD1-rf6p26-0dxgP0KhAGKz3ScFZXmwEz18zJCGFzx6IXxy8Z6q8QIV4rfwDsasRAvL0WBfK9b9VQX8YBTIg_Z5K3KsuPTeT94VJHmX9vzFUL31ibPbhl40jvXgadp"
+    },
+    {
+      "title": "techradar.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdONXIvC5kRntiAtohCe_sgWyMim_lyc_LuVcZ03HDpgRcIMDxjQg6525wJXlh4KIKHnnsddxkprmtRXq9cSwoL_XS2N-fNMQUHba74utek452yw81fJ_VmOirHfXCEtYZ4vG3h6JyRi4g_ZRa8Rg-24_QgcAbYrHOHMDrBBmQX09_UYKnZXhWwhULUBmOM-f3gOzdzPnaQ5LUKqXF9fk_bf4DdLU5PGS4JgpuH6NyTn4Ef-ydclX15N1AzbrbZ-wWQqsvq74J"
+    },
+    {
+      "title": "sharjah24.ae",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-df49JMDvlrw5EXzZe0jqCl8R7T-zb7X-DvvaRCwdU0Tnz-qcRN46aKqRdOmClifL8ISFCL7gdnyN1oeHN4A9yO_35NWopfVnn21Aa27e5pOUTj7VBXREKiJBsaPMKjINH4fvifyjnDthzUyY5O1TEl1qIwGRJshYEtOSI8hZQP1QQHa57bEK8WBPzpGc7w=="
+    },
+    {
+      "title": "emergent.sh",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEms7AiggOKGUd8sViun9QMBGV9Uav22WaavJ-7E3Mot7-THm8dPctnWZ1_8T0gaJMI_Raiy4nulXpeQSyrsQczTVMKnMsYtHSt_CTzNg6yQRRI5Aurjjnqj5ROh9rm352xN0xWC3mfGdFsfhGSwU1A"
+    },
+    {
+      "title": "japantimes.co.jp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2W4QC2gKzeJhmNZ_SutShtMG1w-TRp82LtPFBBhIs8yuJSvvjvf_EJ4VvEdEBE_iufGES5MZkQmVHpzZO8ogDGXRmrYTLlHAZngCtwQjUepgH4-kG-_hia0zgrYpOTb-s8W2lKbvX2IFg1eRZCBNETfPZWp_NEi9i7ZkGwgD_kLnExjH0XfjxJeqQBA=="
+    },
+    {
+      "title": "theguardian.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuRrZS7oxY-ucnhoQhdGoxKnRlI7RuTK81lDWDVw7BvGdREKHhX1Q3gbuH0sTebq5h4zIk9kUW-UIhCU-6lonW06QSZinCvcAVKxcNoNp-R5wEDAhwGdyjhT1wypyruawqMJURGwGke4OX1KHf1i_b8YKGBR_UL4s86s5rmKgeeGNDZYc4pUI1QxG_LCYcKM2yY0vjszVC"
+    },
+    {
+      "title": "mycentraloregon.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNGuBmekyZeMAJyKwsPpMvlvGN9G6OItGSW6CHLUhyd96QTUA-v7oxblJfNgnfStbJpB51_ILqNOonEBi7XWE7umqtw06V6arkuzRWKybB_Va9hN0qEfWrmqN2_MYANtOKVckdRVOCQQY_HsZoGbS3fkdo7TjfTTk1WjTorIKvmsawRo8EVbiGhJKv6hkS5rv5xUW-YTirNehXmORg"
+    },
+    {
+      "title": "wsjm.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzLzUf-Bb_XURCMMr42ZsQUtX0ZSXcnuViQq9XkYrTj-ZPsPpBhqBtMwr12W6txRDXzF7yxRyQJU2zc_wiid154jucwF9kcmec3aVoEfUXULxZc2NCtbI_8qZFUw_Vv0RXo-2ssUKOhh14qU8bQsau0NNQY4NyM0K168lW_DrpFkJwPY8a9GvU_u_337iKKXhnlQ=="
+    },
+    {
+      "title": "techcrunch.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMu7JtA4VYCAhuDjKUAgonYO29fonMuaEOPtcwVXNfeNoQAdochDDjzDk1DGnjGxjMVdTpMBPKDJ5QJLQeoe78jEzpR0GmHuoCIOaUxhgfgUV1HnCd-hBZu-N0iLNdmkXw6cyf2OiXM_eN_QZMMHx-bApxI26dB-gwRLlcRX5LNU5bOLxszNeIb0_lqEu_iLuSOIwQ"
+    },
+    {
+      "title": "dawan.africa",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-MzC-R973VjX-D0FrgUxgPgcyRIOOnyJ89_BGLXPppTFwMT-cflLXUsa37enFdODghb_A0IvTc8NtZzLnO2Gb15lPYBxG8j4HHl2c_HDZ19wi2o_-8HKOB5KCAMRKWH_ZXUPJJUUIBd2ztuwrEoP--pBghiz8WubgFRcWAewTUWNzyqp2bVJ6Ko1uBwEObO8UuA=="
+    },
+    {
+      "title": "investing.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0SCGJkKXDBbHMUlZs7RU7_AYq2GIJ04pISo6-zma435q0x4QPq4TUVmMkdoAlVev5txvJ2WM3VVfVLBPQlDiZ0-G8vaTJpTFwaPSiPh3bmp-cEbR3S8NwPhMUPvxZqFyXYbREERX_qLFSUBHYt2pc7mH5IgKa2FHUJQeX7RlTIVnvWF0g_AKfeb3qAOQeyVPJf-3amr9z9QbC0GZj5Ks="
+    },
+    {
+      "title": "gurufocus.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkMRXpYzB2f1QvS-eoGjZwro_Hw9QMzSUy3qN1xI8_CTWvdwBuVm5yb13iFi9TWGNAhxFO0W6d8hPDRVnrnw6OR1VgVIW-d88HcER1M7qbVo-kYNP8uGHuSUxYbyMkpZKqixq2_07rdnEvzYauw3vGuUWwiepENbQ1c4Bxulv7eWiwQ2m3Mqy2NN-NUhyQ41ldnQ=="
+    },
+    {
+      "title": "macdailynews.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlBOsU4-zBTL2ydeAtvkljpKXR2AcS8GXdgH80vI5nDgRMKxy72l_2lsu12yRcuSkm_dlM8L-U4We14Y7rVa4hjiBBgEKCTAVVwvoUy8aMf_IgIVHRfmN-Qkykf3yKsSiHow9bAHcPfPC3j-xkVf7tf_7jB-kAY_jw5xcDO9ZCncr4p2BNKebW2Kl9nnZEn9hfScbGttuDxhkrW_stjzvWyPEtQikH5Op-R_65iWp1tnVSwwUaSdMu"
+    },
+    {
+      "title": "japantimes.co.jp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkLYyz6TzpkBHYKd7v_hjlJJbs1WL51xEjIIMMIuNOtArm1Bwwxb20fCVOrH5ZcljIyDynd2Je7mpCoT_-6Uc2-BIfNY-KRoA6Kc9iHB19bREZs7_XQE82LCpRWyU19zih84Z5g5ZS7UCglI7VQAZdBSEbnT8FBiLJltxZ52wMCN_wG_se2s3A9XmYOQoO"
+    },
+    {
+      "title": "manufacturing.net",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLSoMA4qHhD19bqDHzbaITLVyYNlhShGlJQJrHzMc435BZ8CUjl1mVGOR-H9wJ3ZRjmUnz_IYmmoZBMzyTx9_0xBOSyCeezDRN0gKKb-3CRnCKI_4D1YemtRTOnxZA5J9_a3q3Dc4NFYqPnlsJVEnXnaAF1v8F1vnMaxLfTO_9kX0EKzRN6GszrCvnXP3DpoeflrN1agm-kKB235IJIh2nWXx_C5rXYpmtpV-PrijMhQ=="
+    },
+    {
+      "title": "eurasiareview.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSyn40Phq7mz3p102ktAd6Ro_p0K33TakKqrOjZzqLkpQAR24BVFirgvQqSukQhS2ASsSCsMPcyQY0vuaej9vS4vcDXwOBiFYihlesSWC3EkhBkd8nPHoKto6LE4gIhYz9Gj34efdz2jw072FPeGfVTQq3HfomyvfzHa2bkOk22Jsk_GAOHXlERWACj_yUk50UZjC-vFRqaqBI"
+    },
+    {
+      "title": "malwarebytes.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmq4sS8M5H7RrGxSXLOApSCaR2KQd-Go1S6lhRnGE3t-l2mZcPa4PvXDP8OBZ-CeopqdHNEAiXImTeY9Udve6jBW0b7yOGcMmuXN5uyiyOvtH5rMQf4NH15ECQvk_vHG4osjjVVVwxKaeaqVUR5NfsB0pF4YCZPER1p18T2uaO-fO3zlldgcWst5LrAO6mZrbHajo8bxSGnOyR2ddqkwUF1zuoFo--xM2lvkG_fHsfBA=="
+    },
+    {
+      "title": "chosun.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvlQAtyon1EXcJw3joDYF9XUDmIkqnzfvMcQSTBcFYOEPL0E7BUmMTm8eaPktmwZ39WNUVp25hdg1jOE5lZIBSv04ORo1DlM42uRgo8ORvqpf8fUOMxzFh9PDjugJeOvVqh1JS15Gg4SOreZ33AmL1WiJ20QTXQS70bANjL4TIZxwkV-rTdQ=="
+    },
+    {
+      "title": "latitudemedia.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHk02UzxhRfQAFRss_n2qSoSfuRJ6h5IH5uynCuCmP3najun6OZz4MTNqfxGyGEbGMwnBjrRo1z2npgXkaUH8zOt0I0ZkL_5IJW2OIBP_rbuHHJS_FO7hHwsbZniWnyHeRQW-PlFNCiY94OvNXMoJQKyvrTyfNG4RKe5fUpU4BhxTE="
+    },
+    {
+      "title": "missionlocal.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJBYteczqIDh_pA4cLQ9U4s0_QX4vwgjudflHXMasFjrNXUbkYqgN87jH5GGWpiSnFBD59mQON4VTvvpjBLt6Qh2kP5LMXZ1RE-BUBg8Mnyhbh9cpJnWCkr-ijp1DA_KQEOJ1bX49dxPRKS50UeMdK7aMpNcUlsJvRafFezCFLuKkm4ZfilUFFwQ=="
+    },
+    {
+      "title": "growsf.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIgX1uhgcmmFeVd4CBWo4uKVoH3Duejqcq-pZvIHa7qE9g7jC8TDUdPL_2JV4Mm2X4ASf90BSkRPVvVC-JuslEhPqF9bhilO9KYLY1kI1-WVMWI7KbtE0um4_4flRF288kQqxHP14ptYKDpmtspJSqOLu_dXw4EJICzujfKKa5ikFKh-BrZGWr"
+    }
+  ]
+}
