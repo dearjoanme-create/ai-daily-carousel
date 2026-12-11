@@ -1,4 +1,5 @@
 """每日流程：蒐集新聞 → 寫內容 → 出圖（超出版面就自動改短，最多 2 次）→ 上傳 Google Drive。"""
+import os
 import shutil
 import subprocess
 import sys
@@ -7,6 +8,11 @@ from datetime import datetime, timedelta, timezone
 PY = sys.executable
 today = datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d")
 content = f"content/{today}.json"
+
+# 定時排程（含 07:17 備援）：今天已經產生過就跳過；手動按 Run workflow 則一律重做
+if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and os.path.exists(f"output/{today}/10.jpg"):
+    print(f"今天（{today}）已經產生過，跳過")
+    sys.exit(0)
 
 
 def run(*args: str) -> subprocess.CompletedProcess:

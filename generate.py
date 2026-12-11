@@ -86,6 +86,25 @@ def sources_from(resp) -> list[dict]:
     return out
 
 
+def recent_titles(today: datetime, days: int = 3) -> str:
+    """前幾天已經發過的新聞標題，用來避免重複。"""
+    lines = []
+    for d in range(1, days + 1):
+        p = ROOT / "content" / f"{(today - timedelta(days=d)):%Y-%m-%d}.json"
+        if p.exists():
+            data = json.loads(p.read_text(encoding="utf-8"))
+            for n in data.get("news", []):
+                lines.append(f"- {n['title'].replace(chr(10), '')}：{n['body']}")
+    return "\n".join(lines)
+
+
+AVOID = """
+以下是前 3 天已經發過的新聞。同一件事（就算換了說法或有後續小更新）不要再選，
+除非有真正重大的新進展，而且要在內容裡講清楚「新」在哪裡：
+{titles}
+"""
+
+
 def collect(today: datetime) -> tuple[str, list[dict]]:
     since = (today - timedelta(days=1)).strftime("%Y-%m-%d")
     prompt = f"""今天是 {today:%Y-%m-%d}（台灣時間）。請用 Google 搜尋，找出 {since} 到今天這段期間，
@@ -93,6 +112,9 @@ def collect(today: datetime) -> tuple[str, list[dict]]:
 優先順序：一般人用得到的新產品或新功能 > 大公司重大動作 > 跟台灣有關的（半導體、供應鏈） > 政策法規 > 有趣的冷知識。
 避免：純學術論文、太技術的模型評測、同一件事重複列。
 每則寫：標題、發生什麼事（含關鍵數字）、日期、來源媒體、原始網址。只列真的在這段期間發生、有可靠來源的新聞。"""
+    titles = recent_titles(today)
+    if titles:
+        prompt += AVOID.format(titles=titles)
     resp = ask(prompt, search=True)
     return resp.text, sources_from(resp)
 
@@ -103,6 +125,7 @@ def write(today: datetime, notes: str) -> dict:
 {notes}
 
 請從中挑 8 則最值得一般人知道的（主題盡量分散），寫成 10 張的 Threads 圖文內容。
+{AVOID.format(titles=recent_titles(today)) if recent_titles(today) else ""}
 {STYLE_RULES}
 {SCHEMA_HINT}"""
     data = parse_json(ask(prompt).text)
