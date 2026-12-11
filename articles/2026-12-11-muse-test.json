@@ -1,0 +1,204 @@
+{
+  "title": "Meta Muse AI 代理正式登台",
+  "source_url": "https://mashdigi.com/meta-muse-ai-agent-taiwan-launch",
+  "slides": [
+    {
+      "type": "cover",
+      "badge": "台灣正式上線",
+      "title": "Meta Muse\nAI 個人代理\n懶人神隊友",
+      "sub": "不只聊天！自動開瀏覽器幫你比價、訂位、做行程",
+      "chips": [
+        "正式登台",
+        "自動執行",
+        "免費使用"
+      ]
+    },
+    {
+      "type": "compare",
+      "label": "核心差異",
+      "title": "Muse 與傳統\nAI 差別在哪",
+      "cards": [
+        {
+          "name": "一般 AI",
+          "value": "只會聊天",
+          "unit": "問答回覆",
+          "desc": "只能提供建議與文字"
+        },
+        {
+          "name": "Muse",
+          "value": "幫你做完",
+          "unit": "目標導向",
+          "desc": "自動操作網頁完成任務"
+        }
+      ],
+      "notes": [
+        "關閉 App 後 Muse 依然會在背景繼續執行",
+        "遇到重要操作（如付款）會先尋求你的確認"
+      ],
+      "source": "Mashdigi 報導"
+    },
+    {
+      "type": "big",
+      "label": "運作機制",
+      "title": "專屬雲端\n虛擬電腦",
+      "big": "VM 電腦",
+      "caption": "Muse 在獨立的安全雲端環境中運行，配備完整瀏覽器幫你操作",
+      "notes": [
+        "使用獨立 Linux 系統，保障個人資料與權限隔離",
+        "用戶可以隨時接管瀏覽器，掌握完整控制權"
+      ],
+      "source": "Meta 官方說明"
+    },
+    {
+      "type": "groups",
+      "label": "在地整合",
+      "title": "台灣首批\nAI 特約商家",
+      "groups": [
+        {
+          "name": "電商購物",
+          "items": [
+            "momo",
+            "PChome",
+            "蝦皮購物",
+            "91APP"
+          ]
+        },
+        {
+          "name": "旅遊預約",
+          "items": [
+            "長榮航空",
+            "Klook",
+            "KKday",
+            "inline"
+          ]
+        }
+      ],
+      "note": "不需學習複雜指令，AI 自動為你跨平台處理",
+      "source": "Mashdigi 報導"
+    },
+    {
+      "type": "steps",
+      "label": "上手指南",
+      "title": "簡單三步驟\n開始交辦任務",
+      "steps": [
+        {
+          "title": "下載應用程式",
+          "desc": "支援 iOS、Android、Mac 及網頁版"
+        },
+        {
+          "title": "連結日常帳號",
+          "desc": "可串接 Google、Instagram 等服務"
+        },
+        {
+          "title": "像朋友般對話",
+          "desc": "直接說出目標，系統會自動拆解執行"
+        }
+      ],
+      "note": "年滿 18 歲使用 Meta 帳號即可免費開始",
+      "source": "Mashdigi 報導"
+    },
+    {
+      "type": "examples",
+      "label": "生活應用",
+      "title": "可以直接\n照抄的指令",
+      "items": [
+        {
+          "title": "搶票盯位",
+          "quote": "幫我每小時查高鐵剩餘座位，有空位立刻通知我"
+        },
+        {
+          "title": "靈感整理",
+          "quote": "把我在 IG 收藏的餐廳貼文整理成週末出遊清單"
+        },
+        {
+          "title": "商品比價",
+          "quote": "幫我比價這款耳機，排除無現貨並整理成表格"
+        }
+      ],
+      "note": "只要說出最終目標，不需撰寫複雜提示詞",
+      "source": "Mashdigi 報導"
+    },
+    {
+      "type": "list",
+      "label": "特色功能",
+      "title": "亮點功能\n一次了解",
+      "items": [
+        {
+          "title": "專屬 Spaces 空間",
+          "desc": "為單一目標打造專頁，集中管理行程與動態"
+        },
+        {
+          "title": "背景持續執行",
+          "desc": "關閉 App 後任務不中斷，有進度主動通知"
+        },
+        {
+          "title": "自製工具能力",
+          "desc": "若缺乏現成工具，Muse 能自行撰寫程式處理"
+        }
+      ],
+      "note": "跨平台支援 WhatsApp、網頁與擴充功能",
+      "source": "Mashdigi 報導"
+    },
+    {
+      "type": "list",
+      "label": "資安防護",
+      "title": "隱私與安全\n防護機制",
+      "items": [
+        {
+          "title": "高風險操作確認",
+          "desc": "寄信、付款或訂位前，一律先尋求授權"
+        },
+        {
+          "title": "隔離執行環境",
+          "desc": "憑證與權限獨立儲存於 Secure VM"
+        },
+        {
+          "title": "模型訓練自主權",
+          "desc": "用戶可在設定中隨時退出互動軌跡訓練"
+        }
+      ],
+      "note": "重要交易與付款仍由用戶自行在合作平台完成",
+      "source": "Mashdigi 報導"
+    },
+    {
+      "type": "compare",
+      "label": "跨平台支援",
+      "title": "多元管道\n隨時調用",
+      "cards": [
+        {
+          "name": "手機裝置",
+          "value": "隨身帶著走",
+          "unit": "雙系統",
+          "desc": "支援 iOS 與 Android"
+        },
+        {
+          "name": "桌面電腦",
+          "value": "網頁與擴充",
+          "unit": "多平台",
+          "desc": "支援 macOS 及 Chrome"
+        }
+      ],
+      "notes": [
+        "還可以透過通訊軟體 WhatsApp 直接與 Muse 對話",
+        "大部分日常需求皆可免費使用，無須綁定信用卡"
+      ],
+      "source": "Mashdigi 報導"
+    },
+    {
+      "type": "outro",
+      "title": "AI 代理時代來臨\n讓 Muse 替你分擔",
+      "points": [
+        "告別複製貼上與繁瑣比價",
+        "自動拆解目標並背景執行",
+        "台灣合作夥伴陸續上線中"
+      ],
+      "cta": "快去下載體驗 AI 數位助理"
+    }
+  ],
+  "caption": "Meta 個人 AI 代理「Muse」正式在台灣上線囉！以往 AI 只會聊天回問題，Muse 則是直接開啟專屬雲端瀏覽器幫你把事情「做完」！\n\n🎯 Muse 必看亮點：\n👉 告別提示詞：像跟朋友聊天一樣說出目標就能自動執行\n👉 雲端背景運作：關掉 App 依然持續幫你比價、盯高鐵票\n👉 台灣在地串接：攜手 momo、蝦皮、長榮航空、Klook 等品牌\n👉 資安雙重防護：重要付款或寄信前一律需由你確認\n\n你會想請 Muse 幫你處理生活中的什麼繁瑣小事呢？在底下留言交流吧！\n\n#Meta #MetaMuse #AIAgent #AI代理 #科技趨勢",
+  "warnings": [
+    "Meta Muse 於台灣市場的付費訂閱方案價目表尚未公開，目前大部分基本功能可免費使用。",
+    "台灣目前不支援 Stripe 與 Meta Pay 內部直接付款，購買與預訂會在確認後轉接至合作夥伴系統。"
+  ],
+  "search_sources": []
+}
