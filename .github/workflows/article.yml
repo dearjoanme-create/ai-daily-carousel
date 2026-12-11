@@ -1,0 +1,67 @@
+name: 文章輪播圖
+
+on:
+  push:
+    branches: [main]
+    paths: ["articles/*.txt"]   # 有新的文章 txt 推上來就自動做圖
+  workflow_dispatch:
+    inputs:
+      file:
+        description: "要重做的文章檔，例如 articles/2026-12-11-muse.txt"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: article
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: 找出這次要做的文章
+        id: files
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "list=${{ github.event.inputs.file }}" >> "$GITHUB_OUTPUT"
+          else
+            echo "list=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'articles/*.txt' | tr '\n' ' ')" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 安裝套件與中文字型
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q fonts-noto-cjk
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: 產生輪播圖
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: |
+          for f in ${{ steps.files.outputs.list }}; do
+            echo "=== $f ==="
+            python article.py "$f"
+          done
+
+      - name: 存回 GitHub
+        if: always()
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add articles output/articles
+          git commit -m "文章輪播圖 ${{ steps.files.outputs.list }}" || echo "沒有新檔案"
+          git pull --rebase -q
+          git push

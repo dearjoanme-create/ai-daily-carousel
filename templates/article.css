@@ -1,0 +1,92 @@
+/* 文章輪播圖版型：深藍底＋螢光綠（跟 Muse 台灣攻略那組同一套） */
+@font-face { font-family: "Space Grotesk"; font-weight: 500; src: url("fonts/space-grotesk-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Space Grotesk"; font-weight: 700; src: url("fonts/space-grotesk-latin-700-normal.woff2") format("woff2"); }
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+:root {
+  --navy: #0F1226; --card: #1B2042; --lime: #C8F04A;
+  --ink: #F4F4F0; --muted: #B4B9D6; --faint: #8D93B5;
+  --num: "Space Grotesk", "Noto Sans CJK TC", "Noto Sans TC", sans-serif;
+}
+html, body { width: 1080px; height: 1350px; overflow: hidden; }
+body { font-family: "Noto Sans CJK TC", "Noto Sans TC", sans-serif; }
+
+.slide { position: relative; width: 1080px; height: 1350px; padding: 72px 80px;
+  background: var(--navy); color: var(--ink); display: flex; flex-direction: column; overflow: hidden; }
+.slide.lime { background: var(--lime); color: var(--navy); }
+
+.top { display: flex; justify-content: space-between; align-items: center;
+  font-family: var(--num); font-weight: 700; font-size: 28px; position: relative; z-index: 1; }
+.top .handle { color: var(--muted); }
+.top .page { color: var(--lime); }
+.lime .top .handle, .lime .top .page { color: var(--navy); }
+
+.label { margin-top: 48px; color: var(--lime); font-weight: 700; font-size: 32px; }
+h1 { margin-top: 12px; font-weight: 900; font-size: 88px; line-height: 1.12; white-space: pre-line; }
+.content { margin-top: 40px; display: flex; flex-direction: column; gap: 16px; }
+.note { margin-top: 32px; font-size: 28px; line-height: 1.5; color: var(--muted); }
+.source { margin-top: auto; padding-top: 24px; font-size: 22px; color: var(--faint); }
+.n { font-family: var(--num); font-weight: 700; color: var(--lime); }
+
+/* 封面 */
+.cover .deco1 { position: absolute; right: -160px; bottom: -160px; width: 520px; height: 520px; border-radius: 50%; background: var(--navy); }
+.cover .deco2 { position: absolute; right: 90px; top: 300px; width: 120px; height: 120px; border-radius: 50%; border: 4px solid var(--navy); }
+.cover .badge { margin-top: 56px; align-self: flex-start; background: var(--navy); color: var(--lime);
+  font-weight: 700; font-size: 32px; padding: 12px 24px; border-radius: 999px; position: relative; }
+.cover h1 { margin-top: 32px; font-size: 128px; line-height: 1.06; letter-spacing: -2px; position: relative; max-width: 900px; }
+.cover .sub { margin-top: 32px; font-size: 36px; line-height: 1.5; font-weight: 500; max-width: 760px; position: relative; }
+.chips { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 32px; max-width: 860px; position: relative; }
+.chips span { border: 3px solid var(--navy); font-weight: 700; font-size: 30px; padding: 8px 22px; border-radius: 999px; }
+.cover .swipe { margin-top: auto; align-self: flex-end; display: flex; align-items: center; gap: 16px;
+  color: var(--lime); font-weight: 700; font-size: 36px; position: relative; }
+
+/* 重點清單 */
+.bullet { display: flex; gap: 20px; align-items: flex-start; background: var(--card); border-radius: 22px; padding: 26px 30px; }
+.bullet .n { font-size: 34px; width: 40px; flex: none; }
+.bullet .t { font-size: 32px; line-height: 1.5; font-weight: 700; }
+.bullet .d { margin-top: 4px; font-size: 27px; line-height: 1.45; color: var(--muted); font-weight: 400; }
+
+/* 步驟 */
+.step { display: flex; gap: 28px; align-items: flex-start; }
+.step .n { flex: none; width: 76px; height: 76px; border-radius: 50%; background: var(--lime); color: var(--navy);
+  display: flex; align-items: center; justify-content: center; font-size: 38px; }
+.step .body { flex: 1; background: var(--card); border-radius: 22px; padding: 24px 30px; }
+.step .t { font-size: 34px; font-weight: 700; }
+.step .d { margin-top: 6px; font-size: 27px; line-height: 1.45; color: var(--muted); }
+
+/* 方案比較 */
+.cards { margin-top: 40px; display: grid; gap: 16px; }
+.cards.c2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.cards.c3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.pcard { background: var(--card); border-radius: 24px; padding: 32px 28px; display: flex; flex-direction: column; gap: 8px; }
+.pcard.hi { background: var(--lime); color: var(--navy); }
+.pcard .name { font-weight: 900; font-size: 36px; }
+.pcard .pre { margin-top: 12px; font-size: 24px; color: var(--muted); min-height: 34px; }
+.pcard .val { font-family: var(--num); font-weight: 700; font-size: 50px; line-height: 1.05; word-break: break-all; }
+.pcard .unit { font-size: 24px; color: var(--muted); }
+.pcard.hi .pre, .pcard.hi .unit { color: var(--navy); }
+.pcard .desc { margin-top: 14px; font-size: 27px; font-weight: 700; line-height: 1.4; }
+.slashes { margin-top: 40px; display: flex; flex-direction: column; gap: 16px; }
+.slashes div { display: flex; gap: 16px; font-size: 28px; line-height: 1.5; }
+.slashes b { color: var(--lime); font-weight: 900; }
+
+/* 大字重點 */
+.bigbox { margin-top: 48px; border: 3px dashed var(--lime); border-radius: 28px; padding: 44px 44px; }
+.bigbox .big { font-family: var(--num); font-weight: 700; font-size: 132px; line-height: 1.05; color: var(--lime); word-break: break-all; }
+.bigbox .cap { margin-top: 16px; font-size: 34px; font-weight: 700; line-height: 1.45; }
+
+/* 分類清單 */
+.group { background: var(--card); border-radius: 24px; padding: 26px 32px; }
+.group .gname { font-size: 28px; font-weight: 700; color: var(--lime); }
+.group .chips { margin-top: 14px; gap: 12px; }
+.group .chips span { border: 2px solid var(--muted); color: var(--ink); font-size: 29px; padding: 6px 20px; }
+
+/* 結尾 */
+.outro h1 { margin-top: 64px; font-size: 80px; position: relative; }
+.outro .points { margin-top: 48px; display: flex; flex-direction: column; gap: 18px; position: relative; }
+.outro .points div { display: flex; gap: 20px; font-size: 34px; line-height: 1.45; font-weight: 700; }
+.outro .points b { flex: none; font-family: var(--num); width: 52px; height: 52px; border-radius: 50%;
+  background: var(--navy); color: var(--lime); display: flex; align-items: center; justify-content: center; font-size: 28px; }
+.outro .ctabox { margin-top: auto; background: var(--navy); color: var(--ink); border-radius: 28px; padding: 36px 40px; position: relative; }
+.outro .ctabox .c1 { font-size: 36px; font-weight: 900; }
+.outro .ctabox .c2 { margin-top: 14px; font-family: var(--num); font-weight: 700; font-size: 30px; color: var(--lime); }

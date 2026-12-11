@@ -21,6 +21,16 @@
 
 也可以隨時到 **Actions → 每日 AI 圖文 → Run workflow** 手動執行一次。
 
+## 文章輪播圖（手動）
+
+把文章內文或網址存成 `articles/日期-主題.txt` 推上來，GitHub 會自動：
+
+1. 請 Gemini 讀文章，挑合適的版型（封面、重點清單、步驟、方案比較、大字重點、分類、範例指令、結尾）寫成 10 張
+2. 用深藍＋螢光綠版型出圖，右上角放 @hello20272829
+3. 存到 `output/articles/日期-主題/`：`01.jpg`~`10.jpg`、`caption.txt`、`review.txt`（含 Gemini 提醒要確認的地方）
+
+想重做某一篇：Actions → 文章輪播圖 → Run workflow，填檔名。
+
 ## 檔案說明
 
 | 檔案 | 用途 |
@@ -30,6 +40,9 @@
 | `templates/style.css` | 版型（顏色、字體、大小）|
 | `drive_upload.py` | 上傳到 Google Drive |
 | `daily.py` | 把上面串起來的每日流程 |
+| `article.py` | 文章 → Gemini 寫 10 張 → 出圖 |
+| `render_article.py` | 文章輪播圖的出圖程式 |
+| `templates/article.css` | 文章輪播圖版型（深藍＋螢光綠）|
 | `get_drive_token.py` | 只在自己電腦跑一次，取得 Drive 授權 |
 
 ## 設定一：Gemini API key
