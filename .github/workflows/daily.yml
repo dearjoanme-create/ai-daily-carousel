@@ -2,12 +2,15 @@ name: 每日 AI 圖文
 
 on:
   schedule:
-    - cron: "17 22 * * *"   # UTC 22:17 = 台灣時間每天早上 06:17
-    - cron: "17 23 * * *"   # 備援：台灣時間 07:17，今天還沒產生才會補跑
-  workflow_dispatch:         # 也可以在 Actions 頁面手動按「Run workflow」
+    - cron: "17 23 * * *"   # 備援：台灣時間 07:17，若 cron-job.org 沒跑到才補跑（今天已產生會跳過）
+  workflow_dispatch:         # 由 cron-job.org 每天 06:17 觸發，也可手動按「Run workflow」
 
 permissions:
   contents: write
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
 
 jobs:
   build:
