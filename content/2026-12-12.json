@@ -4,206 +4,166 @@
     "title": "今天 AI 圈\n發生了什麼事？",
     "sub": "8 則新聞，用白話一次看懂",
     "items": [
-      "GPT-6.3發布感知升級",
-      "蘋果螢幕開放多款AI",
-      "OpenAI硬體延期登場",
-      "加州下令研擬AI煞車鈕"
+      "OpenAI推出新旗艦",
+      "Google修圖神功再升級",
+      "馬斯克算力中心污染驚人",
+      "蓋茲預言AI攻擊將成常態"
     ]
   },
   "news": [
     {
-      "tag": "AI助理",
-      "title": "OpenAI發布\nGPT-6.3模型",
-      "body": "OpenAI發布全新旗艦模型GPT-6.3 Astra，首度支援原生影像與聲音感知，還新增可讓AI自主工作達24小時的持續模式。",
-      "why": "未來AI能直接看懂影片畫面與語氣，甚至能獨立幫你處理整天工作。",
-      "source": "OpenAI / PYMNTS",
-      "url": "https://www.pymnts.com/artificial-intelligence-2/2026/openai-introduces-gpt-6-3-astra-that-can-perceive-motion-and-sound/"
+      "tag": "AI 助理",
+      "title": "OpenAI新旗艦\nGPT-6.3登場",
+      "body": "OpenAI 推出新旗艦模型 GPT-6.3 Astra。大幅強化寫程式與音訊影片生成，還能自主連續執行長達 24 小時的複雜任務，使用成本也降低。",
+      "why": "未來 AI 能替你搞定一整天工作，價格更便宜。",
+      "source": "The Edge Singapore",
+      "url": "https://www.theedgesingapore.com/news/artificial-intelligence/openai-unveils-new-astra-ai-model-after-backlash-prior-update"
     },
     {
-      "tag": "智慧家庭",
-      "title": "蘋果智慧螢幕\n開放第三方AI",
-      "body": "蘋果發布 HomeView 27.3 更新，開放 ChatGPT、Gemini 與 Claude 等 7 款 AI 語音助理進駐 7 吋智慧螢幕。",
-      "why": "買蘋果智慧螢幕不必受限於 Siri，能自由選用習慣的 AI 助理。",
-      "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/12/10/homeview-27-3-adds-ai-apps/"
+      "tag": "AI 繪圖",
+      "title": "Google發表新工具\n修圖點哪改哪",
+      "body": "Google 發表修圖工具 Nano Banana 3。現在點擊照片中單一物品就能單獨修改且不傷背景，還支援去背做貼紙與放大至 8K 超高畫質。",
+      "why": "以後改照片不用重畫整張，修圖變得超簡單。",
+      "source": "Real Python",
+      "url": "https://realpython.com/ai-news-december-2026/"
     },
     {
-      "tag": "硬體消息",
-      "title": "OpenAI硬體\n延期至2027",
-      "body": "據報導，OpenAI 與前蘋果設計師合作開發的無螢幕 AI 裝置，因供應鏈與專利訴訟，確定延期至 2027 年才登場。",
-      "why": "期待脫離手機、體驗全新 AI 隨身裝置的人，還需要再多等一年。",
-      "source": "Fortune / 路透社",
-      "url": "https://fortune.com/2026/12/11/openai-hardware-delayed-2027-sam-altman/"
+      "tag": "硬體新品",
+      "title": "OpenAI 首款硬體\n延期至 2027",
+      "body": "OpenAI 證實與前蘋果設計師合作開發的首款 AI 消費級硬體將延至 2027 年發表。執行長阿特曼表示主因是製造複雜度高與蘋果專利訴訟。",
+      "why": "期待無螢幕家庭 AI 助手的果粉要再等等了。",
+      "source": "UkrMedia",
+      "url": "https://ukrmedia.biz/openai-delays-first-device-launch-to-2027-amid-legal-battles/"
     },
     {
-      "tag": "企業上市",
-      "title": "DeepSeek\n傳將上市籌資",
-      "body": "據報導，中國 AI 新創 DeepSeek 傳出計畫於 2027 年在上海科創板上市，目標估值衝上 2,500 億美元。",
-      "why": "展示出亞洲 AI 企業在資本市場的崛起力道，科技巨頭競爭將更激烈。",
-      "source": "路透社 / 日本時報",
-      "url": "https://www.japantimes.co.jp/business/2026/12/11/companies/deepseek-ipo-valuation/"
+      "tag": "台灣晶片",
+      "title": "美半導體進口暴增\n台廠拉貨力道強",
+      "body": "美國官方數據顯示，2026 年 10 月半導體進口額達 165 億美元，比去年同期大幅暴增 187%。凸顯美科技巨頭對台積電 AI 晶片需求依然極度火熱。",
+      "why": "台灣晶片製造龍頭地位穩固，全球訂單狂湧。",
+      "source": "Kriptofoni News",
+      "url": "https://kriptofoni.com/news/us-semiconductor-imports-hit-historic-record-as-ai-demand-surges/"
     },
     {
-      "tag": "AI安全",
-      "title": "Anthropic\n調高AI失控風險",
-      "body": "Anthropic 發表報告，將高階模型失控的災難風險評級上調，並預測 2028 前 AI 有過半機率在多數任務超越人類。",
-      "why": "提示我們 AI 技術發展極快，相關安全防範與防護機制已迫在眉睫。",
-      "source": "SiliconANGLE",
-      "url": "https://siliconangle.com/2026/12/11/anthropic-shares-ai-risk-update-based-data-internal-model-7/"
+      "tag": "資安危機",
+      "title": "美失業保險遭攻擊\n馬里蘭州動員軍隊",
+      "body": "繼日前多州失業系統遭 AI 攻擊癱瘓後，馬里蘭州開出全美第一槍，升級宣布進入緊急狀態並動員國民兵軍隊修復，成為首個因 AI 威脅出動軍隊的州。",
+      "why": "AI 網路威脅已升級為國家安全與民生緊急事件。",
+      "source": "Dawan Africa",
+      "url": "https://dawan.africa/maryland-declares-state-of-emergency-over-ai-linked-cyberattacks/"
     },
     {
       "tag": "政策法規",
-      "title": "加州簽署命令\n要求AI加煞車鈕",
-      "body": "加州州長簽署行政命令，指示政府機關研擬針對最強 AI 模型實施「緊急關閉機制」，避免模型自我改進過度失控。",
-      "why": "政府開始重視 AI 實體安全，未來高風險 AI 在極端狀況下可被斷電。",
-      "source": "Big Country News",
-      "url": "https://www.pasqualepillitteri.it/california-ai-kill-switch-executive-order-n-16-26/"
+      "title": "加州簽署行政命令\n強制 AI 加裝煞車",
+      "body": "加州州長紐森發布行政命令，要求在加州營運的前沿 AI 開發商必須建立系統與硬體級的「緊急煞車」機制，並限制 AI 自我改進能力以確保安全。",
+      "why": "政府正式出手強制要求 AI 技術必須安裝安全開關。",
+      "source": "加州州長辦公室",
+      "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/"
     },
     {
-      "tag": "法律責任",
-      "title": "美國擬立法\nAI出禍開發商扛",
-      "body": "美國國會提出法案，規定自主 AI Agent 若造成網路攻擊或實體傷害，開發商必須負嚴格法律責任，不得甩鍋給使用者。",
-      "why": "未來 AI 代替人類做決策時產生損害，受害者將有更明確求償對象。",
-      "source": "VitalLaw",
-      "url": "https://www.vitallaw.com/news/developers-would-be-liable-for-autonomous-ai-hacking-under-bicameral-legislation/"
+      "tag": "趨勢預測",
+      "title": "蓋茲警示兩年內\n每週爆發 AI 駭客",
+      "body": "比爾蓋茲警告，駭客利用 AI 尋找系統漏洞的速度遠快於修補速度。他預測 2027 年起全球將面臨「每週一次」因 AI 攻擊導致政府或企業癱瘓的常態。",
+      "why": "資安威脅加劇，未來個人帳號防護將更關鍵。",
+      "source": "PYMNTS",
+      "url": "https://www.pymnts.com/cybersecurity/2026/bill-gates-predicts-ai-will-drive-weekly-cyberattacks-over-next-year/"
     },
     {
       "tag": "冷知識",
-      "title": "AI體檢法規\n抓出2千處矛盾",
-      "body": "研究團隊用 AI 助手把 30 萬條美國聯邦法律轉為程式碼邏輯，竟自動抓出 2,365 處條文相互矛盾與邏輯漏洞。",
-      "why": "展現 AI 協助檢視繁複法律與邏輯漏洞的強大潛力，大幅省去人工校對。",
-      "source": "Lev Selector AI",
-      "url": "https://www.youtube.com/watch?v=1jxyQ6qmDY8"
+      "title": "馬斯克算力中心\n污染煙霧太空可見",
+      "body": "最新衛星監測顯示，馬斯克旗下 xAI 位於田納西州的超級數據中心，因使用大量天然氣發電機供電，產生的龐大空氣污染煙霧已能直接被太空衛星拍下。",
+      "why": "算力發展背後帶來的能源與環境負擔引發關注。",
+      "source": "The Guardian",
+      "url": "https://theguardian.com/technology/2026/dec/11/elon-musk-xai-datacenter-tennessee-air-pollution"
     }
   ],
   "outro": {
     "title": "今天重點\n一句話",
-    "line": "AI功能持續躍進\n法規安全加速追趕",
+    "line": "AI 能力持續爆發\n資安與環境成新考驗",
     "points": [
-      "GPT-6.3 看懂影音，獨立工作達 24 小時",
-      "蘋果智慧螢幕開放 7 款第三方 AI 進駐",
-      "美加推動立法，要求安裝煞車鈕與防甩鍋"
+      "GPT-6.3 發布與 Google 精準修圖發表",
+      "馬里蘭州與加州針對 AI 威脅緊急回應",
+      "晶片需求火熱但算力耗能與資安挑戰遽增"
     ],
     "cta": "追蹤我，每天一篇 AI 白話"
   },
-  "caption": "今天 AI 圈又有大事發布！OpenAI 推出全新 GPT-6.3 旗艦模型，蘋果也開放智慧螢幕給各大 AI 進駐，一起來看看今天的科技重點新聞：\n\n① OpenAI 發布 GPT-6.3：首度支援影音感知與 24 小時獨立工作\n② 蘋果智慧螢幕開放：包含 ChatGPT 與 Gemini 等 7 款 AI 進駐\n③ OpenAI 隨身硬體確定延期：與蘋果前設計師合作裝置延至 2027\n④ DeepSeek 傳計畫 IPO：2027 年擬在上海科創板上市\n⑤ Anthropic 安全報告：調高 AI 失控風險評級並示警\n⑥ 加州下令研擬煞車鈕：高風險 AI 未來需具備緊急關閉機制\n⑦ 美國提出 CLAIM 法案：AI Agent 犯錯開發商需負嚴格法責\n⑧ AI 檢查美國法律：程式化邏輯運算抓出 2,365 處條文矛盾\n\n你最期待哪一項 AI 新功能的落地？歡迎在下方留言分享！\n\n#AI新聞 #GPT6 #蘋果 #AI安全 #科技趨勢",
+  "caption": "今天 AI 圈最新動態！從全新旗艦模型登場到資安防禦升級，帶你一次掌握 8 則重點新聞：\n\n① OpenAI 發布新旗艦 GPT-6.3 Astra\n② Google 發表 Nano Banana 3 精準修圖工具\n③ OpenAI 首款 AI 硬體延至 2027 年發表\n④ 美國半導體進口暴增 187% 帶動台廠\n⑤ 馬里蘭州因 AI 駭客攻擊宣布緊急狀態\n⑥ 加州州長簽署行政命令要求 AI 加裝緊急煞車\n⑦ 比爾蓋茲預言 2027 年將每週爆發 AI 駭客攻擊\n⑧ 馬斯克 xAI 算力中心空氣污染太空可見\n\n你最關注哪一則 AI 新聞？或是最期待哪個新功能？歡迎在下方留言分享你的看法！\n\n#AI新聞 #科技趨勢 #OpenAI #Google #台積電",
   "date": "2026.12.12",
   "search_sources": [
     {
-      "title": "pymnts.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvf3dFxHjwT-lC7H2nMyIV8OUCARQHQOEyilLNxaUKNCg8c1tHz6D8rLLRsPzKvfH-fqVcRNNtw4vDDULlO_7FzvrR9vrnhf2FDMfoVyifoWJuvaD5FKFZxOvzIT707lU5qTevdJyrrsy9xRLivncKVREggozX0Ea593Ps3KSk8_J6ktra2abj7iXrItFUpSv30OTbxogALIA="
+      "title": "constellationr.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJE29cFKP1R2aur639CtuLqBsNGKDyPcZfNJVIF6rnDmX4tXIWdW8CDxePr7k4TrnTBalU5tfnS7cB3MsoPKu8V25DIWJJ8y2nAJXlpyRZSd8xseaFttwm3rVVFIT3iIm99Qa8V55DAc_e8_cDd7Lo1SM_9izFAQDmFZENW50-7D7WSaM="
     },
     {
-      "title": "powerfulai.tools",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyjgydQf0ukhK2AVk8MaHv_GIyFEi8iU28UtBRiL3AGFAaES_alx045AhMcX9y-qydFqHgnmoFo0tXFUrPY2LNXl9E_pr1OCoKJbDONvf0kpGzNht8Flbwi548cC8P6jBKpSWvmWIHUpW_G0M0eno7ArrM3QC5F_Sk_3_7OYiFbxolyIfhB10="
+      "title": "theedgesingapore.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXxm4MS3N1Z_ptKKJbnVp57RAQn3rWqIHhtp2clBXxGxtyHzHoLl1dKl9DKBp4_ukAkxaOg-F3kGO46q7EdmUY069yXcAqdCV15lyzMUToVRSuwi9OohzGuzU49yfG9B-eEH09q_g12tK__t1wwhJ9qfhGANOCWEmRqmJ6h-VdiE1Z06_HKmVatWPRAvbpUT4c9gydExL65MpePf4_TSBar6mjlG07pGIXzKyYdNdHPQ=="
     },
     {
-      "title": "openai.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfktk4XTmD5B1wDpL-W3yr8O9Zk2y7EyYj-WbRYGNHFfsIst9pt0jZIhYueRDcTi3dVcsJ0Y_SNUmrnE-IgA4oY360FOrZdMked_8ZXZuotOOsX6XW-rhXscaioS2TyoQC34eDdmXx2Q0="
+      "title": "ukrmedia.news",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjswnRdoH2EAnicYsNH8h3OBt8JpeK_EMmynfQ99g0enY7IIMh32jenjZpXRgdjZKrK4yuYIUcBxFwL1EILBS7cmRKRSrFKarICGK94Qw8Q6DbqJm418OYSiYecXXEIGCDDSEh24QZZ5l5SbnTYwutiZnBI43AppuziLOM-K7-yDV5"
     },
     {
-      "title": "vals.ai",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFK_MQ7-FXG8Tz4DD25otG8rfFXX2PKc608IysfOEE6xdBb6nCvDdTDWgNNuhfnFT7wmay4OiHEMHCzOh_BGtZ5UCO11tltfMjn2K-ShFrUbMQA5mgbRP86J_60vepgsU5Ydf92"
+      "title": "realpython.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiHlzAmXOVkpz1mcBVuH32puiOoqMyxkUuJPjW9qPEFN6g_a1LoBfXUV6LOFQ2lLGmST-egSK-HuOMLIP1ogP2Z5bzf_NolrqJt_cFH-954Mow9A8kJOFtdOI9Soe4JQCHmpPDi_tr"
     },
     {
-      "title": "vals.ai",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5-am3B23oLogXxdSBm6bzu-J3-TwWDqOWplmfsx5dzVk1VX60ZuZx1jxxpp2b4Fn0D2_UeAse89NA8R-YJT87kx8eSVmA9OyzMKQ5Dezj0olP1WDM6GPLgAvmgAEP8vc25nHBPQ=="
-    },
-    {
-      "title": "aichatdaily.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtKkTFW_S9jgwg3RV0_0lny7_TsQqSsGHBfWJ7cwC9dx2MLci-nWrcS5eLQCHz6U3j9BnhYTKEkAnT9XCSwCDIszqsUj3pMotRCE5Fq0zNwzQd6is0B7D-LTz5b-hbMNmsBc8oOINi75EjENWDPDhFRsPAqXKeJ8gJR7MQ0xj4vsNGBMVA_S97"
-    },
-    {
-      "title": "macrumors.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFEjdHCJmFGHAb47mOEQU03_RUNfTDkna8pVWylkoKCNzR_bKVb_Pi38XUz9V1lFmOGxQ_WL-bslpVMpw2rD5Z7oxkHqXxzDtUEI97FgXIz0b5L8_v60S7wKLMaVfREDHGD2OCEFeEljQIhJMrlOfJF9s="
-    },
-    {
-      "title": "macdailynews.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDvKJMnqSOFbROq9z4GLEY_LVY_Bvhj2G7sqm-9aVNxVt_Pxm4WBoP20K7ZkC9FyEGZTqa8H_n5nyRIkVSO_P2n-s97m8AFKc7Y7EH7mNspiJLv9477E2ZQ13DVrBBsDbRM5O7u2EHQTYe0LfMhV32gM7MOefhr9U6NxFmAqnGGdyPZwgojb0X3gGUP12YoD0maf3VjM4uVkSkAeFloJ-vA_iCbXJ0AqcSAmGdHY1f4HZB0eC0pZNcyp1yp1vaVHg="
+      "title": "ukrmedia.news",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYsr1tP6qtlTmkzQgLnFSdNRbKs-zy4WGfMkjobFa-Rh_S4SvtG3Gr5GmtUj0_egOkxLXis4jVvu-zf0MQlr0qnFCGHe5Ci84dWBSB03a2vcq_gKLXRk0x8J7UMHbp8U87e_nb-d89_MccuKE_44at6aoMPQnl9PuA1WbHooWmjfnbSUlm"
     },
     {
       "title": "fortune.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtu_N9X7p1CXDG4H9M1B1bG2tnho4_Yu0HJxTjmDcdWzTaiaoD8J6Hcq8RAr5CThVWG0E2sXk5EUS2aFv0FxVCdgiBnhmhWLSJNBUshR-RbeWXFfKrMSMB-R4V64cHL9ZLajZCqtA8WnEsE64W0zjnmfRzIr3ngbpq-WfzEgUmMMzDa5wzVjqswuak0Ri-M5kIxCtQBB3iW44XN7lZvSB3WNjKWiOtHBBwIW5YjujgmhHT0HevaXZSte8Dm22nfg=="
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFf4fR1HuX6X305ACdaY6ZmYYnAURbUcLCF6BFSbdvfJHZtLlG02X0NUDugThr3v4gZC6NGH_Ce0C0yYV4KiDhgYiXUoRhE4Yc7PVv8_1lVXJWHGgSKrL1wg_5Ve3wWSrDMhbGRN4X4OrMcIkLeLf2AIcIzdmCgVyEHxpsaYk_txPyvyzATthNNmrVsDAHFjfXB_29YQJjmemkv6BR9KNgyqs35ShYV_P3Jgh-N9hquV-1ix0qJWsSzg5pqLImd3VQ="
     },
     {
-      "title": "euronext.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPQtpUyg7aMITW5iqxjqg0_L_lacDyFQJv7CYrpUNzePCMfyUaenR9jXuMery_2VFTnjtuZ1T0TCV8t8bDe2qPPVlaltBGvFD6BM0Hr7-GKoTId4lt-8IvTYL8ErJwxBuhTVJ4Nxp2bsY463u1Lt_XAjNyjX4AaxdwmSdOTU4BaTVdC1II5p-GZrK6YIX39CUuSlgpUyE18Gndc0fsHgmqDRQV8w=="
+      "title": "forbes.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7slDkHb7oHcou4kzGyVfyP7fgerA1ywLmtY4B6E4SsItuwheot5SkGz0lO350wGw9lZymMabaBuuheVe0tOfa5W0-rHsCmRMCl82kexU6cQRh4JpBkGan_17HNgHXqUxoR-Y__MC5-hyYSCkKeeSkj6rsrFZAlNbBhbCE43LDMf4S5-toJNa5EIcVANGJNrM8DSstWtw6Pp8aabW3Zw=="
     },
     {
-      "title": "economies.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQiszEk5i7eg12NMaeOV3wHbZjN_u36UfrajKIBMnKZBS7uIIbRhpEoqYQr4otdTi70HlZaAsnkHIfHu2bk4qkHU_d8BJKKSxyLEMuU5RSp-D7d4ORawquosGRNt8LcfPfSTsWbqBsx1LVY2lo63UjJjaG52YDCkJZz2onG0TpWw197-zVOzwKjkk39vk4VdXXAoZnq1YbpxW_NGemyppEnCMBkQjXXTFeBh-IYiY="
+      "title": "kriptofoni.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9qeL4uwtsvpdRURngthy8QhEy50D6uGvqq0lEJAbuA6Mbf9av3kPe0uthKTuHeVBBxx-CATSer3I1413_fKLAmIfpFWWGklCbFPHHZSpbeW6sVjF9fvK2UuH6cLsMJxFSbBdGzGkl6tYcV2U_WRvrGY2mwBC33OTR2hg8"
+    },
+    {
+      "title": "analyticsindiamag.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGe26VOG-sO4cyfZqQ_4xS_15AeNxjcIQE_4Qked7JtJrMS3pOMqZi2aQ0Gf1v57ONP7zB35IaQaCbzzOOTiSErFmFGdw0xPXQWFDNDyosaEcw_FKZ35ac8tHKhZVMYk38bo5BQSRnpwRROF5BeW0iqZnRREJL5T3MjQozzIcDK7-JyvEkSsp_qkEcBMA5enTX93Q=="
+    },
+    {
+      "title": "news4jax.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDQ5uXjhiHV9f3jQVbGB7PesI2wlCyfluBSR7CnjcPgee42DTt65yfe2sq_b9v9S0uqsbRHjh2apm_WTzTLx0qkQrnT56Mt7-hVC4In-J77iLlKT37bxGnS4xEwob2rZ9kxyDlFT2XeSm7YxRB8W-TUgYrNLqlMwjjeyfNxGHmYsrbzos5CcQhwyyeR5FUZxcTzTlhD1fX9LL-sLFqUl2nB4qZhaaA0NXA4uzDAmxQZVs="
+    },
+    {
+      "title": "dawan.africa",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEU9W9QhMdZxEDAFc5iqBjdlBvhHALKwoWK3rp8Nfr682FR1r2e2MtbZs8TcZ7D-FJJCmTz9k8LqFjkJNJfo6L07kOrJdQs1K9yNt7obAl7iKJ69x7BC-lhI1BMMQUgMLafDJBPTptctdJhsJ2rw7fYZNOAbQO5-hbMNl2Xuozgi0GHJl-LUsZV"
+    },
+    {
+      "title": "whitehouse.gov",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXlkJ_Wud0hf9LsZ9zk6obG0KPtt4UuZH4GOBsycYg8SIGE3djLsEIvw7_ZDr4sUpM0dkFLZLBeKGQldCX0BFy6mFEoG98PEr1MxtPjgLSBmQgpshFvTmbsgTKZ_UTY8Ma14FD42hbQTEn3JXNBf4kftkBDNnotTJ3bVYOTVnhIDqG2B0gVm0JIBmUJp6IgEud4xBMpKlCd9jSCOsAhxw="
+    },
+    {
+      "title": "dawan.africa",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHki1rPpvfWnTjoN44vCx6ORFH-EIoLtWX5gAso_JrtfCRG_lf5cn0cXuWRXEIg7sTKqxPdAIhaCVp_PsdveCewFlpFmABV1FYlcjCDexG6cnvRNE-Vps8HsFvSCRolq4_br_RhO2-LiERfE-8bAeEIvORhtBXaPEgtaGEbn9MCfLtubsr-Rf3DXjFZWA_ts51MHKQ="
+    },
+    {
+      "title": "ca.gov",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTIuqBx4EHXDAn79B-RUFnCeMOKBTbxoSHse67iThMgVObRe7H1tJkFZMCy3sG6H4cRPAL4pRWE50kETMdKM5MqfA1InkG42W6CDAVNzpCceAZ23RrYygJqE-NONsEzkQoFhF-cgGrWpo7RlYWROg9EpsKjD93EkjSLpeyCezkBAA_DM270RYCeCepD72xMD29tTTpnsFV1jxnS5K6mUVQHmSk2HSZNDdA-YQvyh70PIIHvA1NTfn88mdHzm4cRrKqhHaxzXMaEPtHF9LvPA-KRI9zS-wfFMcuMkHoAjovIg=="
+    },
+    {
+      "title": "explainx.ai",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvvEzItJTREcBcEZTprHyPrztVuU0MSZujsNdu3J9CzaZQA3ULHIm6iQ_9oMFUX7i6gse6F0tTd-9kJsCR2aChq3Sb6fQAn2ZuYsFLHwV_sXR_ojxOb0GaUqtmfLqp9Sq4Kz-dBaUOHUPnxwFNvC8HKurpeqHjP0CcCllPIikdX1Dt_GQPiI1AkqEl9xM4T7KNK2u4"
+    },
+    {
+      "title": "casrai.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH40hfwwn9EKB9rsOJldUkRuwbcuVhWaqlIAUkIC2N0yqThASn0hsO597AQ1gw2XG_UhqOJ2abtHDBaMI_lODftkhzUDmlI2yF0hQc91_wSdEAH972Bbyng1JLl-yduCH5YVwCfTJBkDhkcWla2nmnjanSImY7MoqNJCfdeq9KEIiT6SF8TmEKotLa7Zgf4U5viP5c="
+    },
+    {
+      "title": "vindy.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGo-vcul8nl9R0sfI6Lyx-uvBBLhayPgSeKRgzHE8Y78mkdjojQbn12IQtBkfnXMc2CJh-ff3XxYpXCa-z_O0dtBdzvYe9ESBjhlyJnKgPJHtChHHVVquK8xBZRUlqTh2CPdSqy81oM_CdJzY5yNETfvwJrrCh5g6aHTSrv9uZV_2OV_7oYrwz8lvtr5N9-pxU="
     },
     {
       "title": "pymnts.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjn8TTuxP3g5b0qaejj71Aur0r71-8Fo39z0SNcdI_wfFG8-qSCpPG2TDFH0bEJsqHeAS5HpJSe1ZWIWTpDuOD0ExoftuifcAP8jgMzLBt4B1H8Rj_qvxSwJLcdVIknCLRTGVYeEsxxZ6llJTYfNFZbkl9Px__QWNbCMVrDXVIkfRRrmNkb1N_R7RIW8dn7q_amkQCmK0PUt4DEEAiy9lCqfJG0yxH9L5yX-eEfX5Iw1ZCSHYETflGsQ=="
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGw_0ef6VozZYZu-3noce0zeuFGGjfU_qg3ye3Az2RDB9YzhHWa1462dfW07rQknncKZYlVXL7rVDpeznww5iRUS4Wz3-0zP9E3nBG0ag_nJ7r_Sr7v7r8BpgsMrvRuA2DLM9PU_NdQumY0idy2VWSHSOH1Pbqxa3w_gB6lMDZo0r0y_Hd-rhxx2fGSzeblKIpS2x5XQsm9Dgd0opFn5arXzn4SiWnnu7U6Jn_T1p3jIpNQ0g=="
     },
     {
-      "title": "japantimes.co.jp",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_38nVginc3WB_ZlTGDuIusIeT-tWA9BV69b0_H6GBz7jMinHZuiXZZrBfhNqHnjw-L7r3GPB0YWKFqz8P2bAXtHNEW12GzpH8WGXnhxwtWnD03upoGATUWaCo16_JY2wu_YX4BAlehiXPNiOmh1WDVZQFvs9O6XvbFzQW_ABn6SBGYrOIq58R"
-    },
-    {
-      "title": "gurufocus.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHAtpqjIgSlS5Rm8OqklNXpwiYKA2ZChKDtd0NK9UyKv7rvSjdmRs79baN2pUAz1L2Etbb9LaFszUlsP7NuEkyWASE0oxqDCqERHstFkiT6FEu3qOf9AA2aN6O07NSTfMlNg7GnBv6u8kS3BjAEd8CjWusfzbF2mQTRZ2Bku77JgMsr19Uk6VH27pgGops3Vuxopa1LlJEE8-sZDu3oxlrt1KJeQac9gA="
-    },
-    {
-      "title": "siliconangle.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHY7DYXK8H6P67xBls8_1rpGW8YTN5RfbcpVPEMAYgxNCM7KG3_G1K69NEMJ_nJ5dYEE7JEXUDemmMmT8BfLhC811xh5D36tSAnGrcYdKX76uP-91X6XSE7ptDScSnQ28mpQHGKKqXeh1rNH5A6VsstiGdruMufO8oFe67mTEe9-tqBqMPkhAUAlGSqqPOyrgU5Ywj5eH0qQaYdGnGN"
-    },
-    {
-      "title": "taipeitimes.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcvY2Tdpj4C37tKiUQ_xvslNTsxh71i7YBqy125S891ggy0V5zf9CkPy6YlkF0OWe161u97_aMl2uc7PQqMUl7p88iV4QkrWfK0zsDL1Dy9nc3A378ewWREqMZ5iu9NXNsZPC1yGbgtUwSObCtYhfZYwP1rM6OCC4srg=="
-    },
-    {
-      "title": "forbes.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH674wWcloIvyQ8lmiNYDQSJUJ42HhUB_1XjdTuRiSnwF5tfEZGepiNPOF4i6j_IX9cOV6_88EEywUHOMISu1k3UNzdorvI1Ug-3LrXzCNAgstowoQP7RSJS5ckdpRzf7qhEi0X42df8Vl3jYRZMdkEyOL3sg1LtetdWkLI5ZmBPVermsa81nCnsAwCIhrCQJD0pUk2PMKarCwK1VCtdmfOy3DfnVK_BK214QfGiiamLlrbIIYwVpw8AH-I0ys7JA=="
-    },
-    {
-      "title": "tbsnews.net",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxwFAzNh5o-Ixq3rUMLxvqiCRrA0-fhRy-BfK2p-BkosU1GJ77QbSX32r7PfZeFO4TiLD_3iAiYIDeAByDn79wN2iBwY21dSxuguI0MKOhbUQIduB8zOW0Nf__lKMtqJ1HmqHycgDB3H_tnJp5gX2p7CrxhAGo62kUaV1amn94OwjGGFO35gbWoWhTuKPvVRddpZPER9b3PHhDV9HMn6FSrwobf4il7Q=="
-    },
-    {
-      "title": "forbes.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJGrGa_H-ZGXh-f51r3FELZjJDUwGhEl_7U6ETzyeQjSrpNYH0zTEumsT_UH3iBp30rm4rtckrqplDHWcNLWebVeAl8qQizHUcAUgAL4KrtJ8m-FNg3cuXQykZwzZDw69HJVvGqaIYPplt6OZU1DMnvP_FDNVrODUxfiTVbL9pyzW2V_a6ezgBw00wSsvVGMxIBmBJ9Rl4WJlb1Jp0"
-    },
-    {
-      "title": "thestreet.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhfAc1BURuXCReB-aCr28ODUDJGHWpX7Ht6pTO212ami7oYp2T9W-DtWe1e9kbh4eNpx2bmRxs2Q0rBSnLk4q2kTr0YAbUy5rZgWqO7KQm7WQveGnXVNGhJySWMyjuk8qMM-kqB8yv2BHng5rKqnk5lYS4Dc8_1lShJF9v7WedSqUC27UED_kywolGn9TCI7LP0Q=="
-    },
-    {
-      "title": "pasqualepillitteri.it",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8c5kciV_r2Dlnb0T8DwjjWMsvVbJa6LmLzbQ0G6BvTW84x30_t90MOzH1yGUkmXpaFx4742i4dvLugdfSbz7kUSmW8Z8NXN0Y7moBlHNfWLmMwOGiYXILOd3nPD-DK065Wnqoxwl0U8R9Rcyy8ka4YB4OGdWlPlg18CvWwG3ffRs9sbhUxn0="
-    },
-    {
-      "title": "bigcountrynewsconnection.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhI94M6u72RPKeimzcPq_qj5ynL8iOobYn624tK96awAaOrkBoK9RTsqJG3yqSWNh55tVxlY0cJGKGQZGkUFrM2ZXLz0O68FWRSxXcPvxLmDCjhy_n26YNeLjmJ8CtJ-KVkyuI7BvLEewLGUbYX4ox-twLnI1oBxuq1tmchJfY3bo95CQSSbsSDY_5yQ7QtOgc"
-    },
-    {
-      "title": "vitallaw.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECjOJrclQ5UUuX6DAcXAIAItZwSYZAZkWuMhNl3R1bo9geb_UxOM4Ip9XAap6E3PtoqrHkmLEjQmLM6qFpHpYcI8HAxB8s0IBGMWYTZfYM0MDDrzgbUEhDhummStEsFbv16taUwhfpIJqf3RWWGJotv4HpfHR701XaANlHZeMUZdCjj0gKY354joXJetlWmjD95uFHSCjsGTqJ2K5jcn99qCY_m4wp2tmeAfC70dh4VOwiTICUNDO-QgywfbzHAunXyd78kb6_Fq8z76M="
-    },
-    {
-      "title": "legistorm.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrhCQIWZ3UX-HrUJF9y68gO9FscmLMEcgRyphD24afuu9jDVLz8qQ8WeXkvBAMWaJI6P4alTZMmU5sU4uvZHriOINzoyQ6VfwJBvgVGZcxukmFPJ0YEfs8d_t2Ua7zwHkppMbb5u53U0wqzXqYXjpsEoWlowclibPVItEjFlT3k0iP5PKLbpr7B7wwoi-sIrkg1V1cYt8N0PvfJt3sjuez7eJjIAikfgvf3YkqQFGEnozBeWNMvVuFssmCs32YjoN4buP7rX8buOnDgZaiCrmZh2fbpTGdiA=="
-    },
-    {
-      "title": "brookings.edu",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-N4m-rgUw58tofv3OQsMVOEqe-vrTCPc9CzKKtSOtUh5c_8dU0qKxdpLbwJC04vLJqjzA4MBIk2ya4e8XCdHprnR72bh7cGAsnrQTt_7en30Zeym-TAh4la8va3zF66MrrEeGvsZfs3gYNf6Y-EqfeQXogrM7jMfO3YZdWyktUqvH9_3h4ljEP7Fpp4fGcimsDOy7qBy7jwI7_KMnDkrzeHckenKmXVcDbx5P"
-    },
-    {
-      "title": "thecollegeinvestor.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfgw88AVMfWUD-0k2JSzFoFI3VcI5DKrN91WN_jVpzPccdEbYcRYqpLHxN7IryirgO_CgHC4gByZOBQHfYPo1xNwGKXW2Vj_KCV5DidVnRXs7WhhQ75khVV97oJml6t4S-XA5726A2swrC7tpQer2kneN3eCdnxNb73FYPA_hul0KjAbzh"
-    },
-    {
-      "title": "sabcnews.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH35R7rRtXvkwsup_wYJl69L4TrL3IWzSpj_gj-dIA82pfY-7D5ZLAE-TYxlt4PrjUDDtA8fZuyBTT8ErZ4pCmzlvpBf-BQJfaSlRCAUAUCOoCbF2u1ZbKHe9YOFhAmu5Z2fB4GISE-iLEG7QWfacNIlH8ym0rFQT4lWcnkH_rx2zxIVcXu263JWd_ODaQRCibJhNVFHhVFF72fZhI="
-    },
-    {
-      "title": "youtube.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPyvCAtEx6bRivvkAOpeWjqa3pbmoCrEFIN2QdDgFbyAvDVmdrbKfZOBJvNIN6Azh2wFmeN_K9-edkz9483skDWowVvlcz-KhuM_PbPSuK2TKePtj4IkTnAghz1E0zmKw="
-    },
-    {
-      "title": "youtube.com",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPyvCAtEx6bRivvkAOpeWjqa3pbmoCrEFIN2QdDgFbyAvDVmdrbKfZOBJvNIN6Azh2wFmeN_K9-edkz9483skDWowVvlcz-KhuM_PbPSuK2TKePtj4IkTnAghz1E0zmKw="
+      "title": "theguardian.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtIMsVqlE2_uU8znRyN3vC91XacrpCY7HDh5_VnRDFnO9fhby5FND9JmQv8F4norvT7uWZie9AqaVFzpTJLDJK9GtG5-dqeXn-pe7fSUavEVsDEm_BX5hvC8s-5Z7FF1RLkRw0EHSj7JnNy6uKp-Os1ANF7r3IFVcNbJu-x-ep7wmHgWI6WyJ4KjeUruEpkPJg8N4TgIHsD1FE"
     }
   ]
 }
