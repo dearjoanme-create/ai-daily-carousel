@@ -2,57 +2,55 @@
 
 ## 每則新聞的原始報導
 
-02. OpenAI全新GPT-6.3（經濟日報 / MacRumors）
-    https://udn.com/news/story/7240/8418934
-03. ChatGPT下架自訂助手功能（OpenAI 官方中心）
-    https://help.openai.com/en/articles/custom-gpts-retirement
-04. OpenAI首款硬體延到2027（Fortune）
-    https://fortune.com/2026/12/11/openai-hardware-delayed-2027-sam-altman/
-05. 美晶片進口額創下歷史新高（Kriptofoni）
-    https://www.kriptofoni.com/news/us-semiconductor-imports-hit-historic-record/
-06. 美擬擴大管制AI機櫃與伺服器（經濟日報）
-    https://udn.com/news/story/7240/8421012
-07. 美簽總統備忘錄防超智慧攻擊（白宮官方新聞稿）
+02. AI 幫手大戰開打Claude Duet 上線（中央社 (CNA)）
+    https://www.cna.com.tw/news/ait/202612110134.aspx
+03. Anthropic 創辦人免費送股票給兒童（TechCrunch）
+    https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-AI-boom/
+04. 質疑開發自主武器Google 權威公開辭職（TechCrunch）
+    https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/
+05. 台灣打造智慧國家十年砸三點二兆（中央社 (CNA)）
+    https://www.cna.com.tw/news/ahel/202612120087.aspx
+06. 川普簽署安保指令防範超級 AI 威脅（美國白宮）
     https://www.whitehouse.gov/briefing-room/presidential-actions/2026/12/11/national-security-presidential-memorandum-nspm-19/
-08. 美參議員喊查Google校園AI（The College Investor）
-    https://thecollegeinvestor.com/46820/blumenthal-ftc-doj-google-ai-schools/
-09. Google推出AI助手防毒工具（Google Cloud Blog）
-    https://cloud.google.com/blog/products/threat-intelligence/virustotal-wiz-agentic-supply-chain-security
+07. 全美教師工會連署要求凍結頂級 AI（explainx.ai）
+    https://www.explainx.ai/blog/unions-back-frontier-ai-freeze-letter-to-schumer-dec-2026
+08. 噪音太吵！SpaceX蓋六層樓高防音牆（TechCrunch）
+    https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-center/
+09. 專家報告預測AI 兩年內超越頂尖人類（台北時報）
+    https://www.taipeitimes.com/News/front/archives/2026/12/12/2003828351
 
 ## Gemini 搜尋時參考的網頁
 
-- openai.com: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2hcLz6uu60UrWDaYA6JxlblrFN_eBE4EKW1Y7F7t3OtF1jpUdVmoIiD1HsvYKlBAfGt08hLrO1ohBxyORD6NxgkUCGEez7C3NwdHhW_da-y48ieTOFDhLubZ6hiN3k8ypS9aH4xB-sDo=
-- udn.com: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmlYLqvjdotmnmnt28tNt26gUp9z_I_PqwItqNm4_TJ8HysNcr0yCt7-S_LjjAvTFx2TRdetYo7yqHDRIwZ90BN-bxfwHi1lA0MEoFDV9eN9JIxPnzj8y5CpXxG1qcifpJFzPXJqaon04KfgzL8RnCh0w0dd0SFpJT
-- macrumors.com: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0jMuDNjwkjHgzMV73ERc1wYhoPG-oz9hrwfDoxYXdwBN0ThEoowPEV4UM9tLqziDV18IfDZO2nJE7JbcV1cV3g0bP-W8VTsDT2Q_uYlR5BhEXUosM13xUIe-odsHmC5T8-GESFP1SCyuw_VTU3B7U
-- openai.com: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEiEso2MWs3s979ycDXgEn-EInyUdu6cSeT-3AJ2uzrsC77p2aZ9ACcutANSjAUMqyGIq3nXo4xMq3AQABbLrE_uVI-jgeYtxcCCTD8DniO0EXo6Jc1WTgvaHS7QxQZIYFHaPkkUR2l0hm_DTK_byfGnPOIU1QN_3ZO7SOVLbhAzsWHgYllufgNIFk=
-- explainx.ai: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJb19gRQZx863DLFlDzzc3JQbVvP8_eSdi6SjLwY9O_mZqnCnfvq_x2g2lEZGM2449lBY8UeQuQPDaGqSQRUviN6nURLezKDP3eOhSrazZ_f1m5Jw6euKuEHBSlpCkbCvL9YPR96hu-dz2jSb-IwJtftCMdx96zUI2-WRbyZpMYbDfL-M_sKy2ULAKm0bdVw4=
-- fortune.com: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJiXKQz4F7VxPDmoKWO2LnZDpWc5O7YhJXmbmsczrBiSE3wc4qptuflW0qKYk2HWJzvog-KvYGYAp4iPfejd8B0S0Hc6rzs8nrOhNY6plCZ57tau0bpCKpmNO1nbohX9s5aTEZbKA57SS3Sbixfxh8CB9krFS7YUQeiHrHbGf4knfue4V6THYRlmkhPy6YmNzZudkr0I88Rd3KtgFwouT_WK0hFoPeKHPeQnsKWIt6ai2puG3tnUya9oESkoY1Vk8=
-- udn.com: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRjGfWkz7Coi89_hY3p4Kfa229zJv8SbBr5EPVuCS6fT1cmrBGZlZlFfiSNLr5QD28iWCmcbPmjIKpFlZg3U-9pwGTQ3ChzsT6rERPyQijPs-Ym0E9U0i4jv12g_JUQMwbcwB73A==
-- forbes.com: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqrBy0568_as8lIl--i8rIEb1gb8rQB1GbgPZ8rodofiqss2YudhH1Ln7D3IV3Fzo3mBsRK_GTOem-MQ1wbKKJtCXw-Dd5vv-vEOyQTzHELeF3XbszqkXDfg9TPdKcorDskgvbhwOGNXP_uYUD8huTyeVwRzH7rQwIc1V4ZECIrciVBZhAydWHLPq3pe_xoE56czaqzDLvsnDpsyrcbA==
-- kriptofoni.com: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBjemrteu7fYKQqxjWKOtxctPC2fH2RiMSFc66eg2dQWM3DhnopdjAAgiET2u49SY2SD29mQ-nn34wbUBojXtdQzlW4kXSHuQoJT51AZ_PYYurZwB-ussO_drtvS3WPY4HB37z6-5OydCwsT-Mh2UrOXfHkpndJA0mpfLofw==
-- udn.com: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE28EtUFgk5i_WrfYvwHbCgdz4yWkCHaSnNr0UyCzUSpXDVBg6oJm4veCz_HvgUWlNSEyc4Acc024ozQlpYwd9MBhd07MbA9OimymUGbVmap9LsZVN-2gsAdc1FP_9uwvgoAxM=
-- udn.com: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8vURDoH6jzptN3e4dobiNoBE6UvvXgcF2AV-hAYZPqC6ZLb-CUDJCcmBtS2Hwij4LnJ4bA5tUuqvo8Hr1OAsL6KEytNHD5DZZ6-S69frYGF1TrOTOD3W1LlnLbA==
-- whitehouse.gov: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtFJ9WR7BBrR05mCJZ8jHmMmSn-IHqcSJTeGn20tJHlJGCw3vLnRADhrouhseYbrKnHDKpn5tDHcYf72nyIgMSeCpX_meGTYApVUtB_n97JV0Vtfv16HviY0U4TPcXTVgxGu2PXEQr0tiRdhPT2Ybw46c_UilQ6xejCiyiG1k5dfVGybIQCc4Ft8-Z9qLCJxdES0tL2xWOidXXGMr-W8Fa
-- news4jax.com: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEa4awqW8o5ueGt2Dgz0JvU8YpFrf9Lsw0K7k6WNqrqxKCX6zaTfVQ62fPZKw_gxWABhgjNKOL3_wGnRHsX6ms8hn3ZagMhKhS1S1JFfY5Sk08OxnuSgmsKfDtrwTYFHj2vwGXy76QHTSA6SRhYM8ysPCepocHotN9K-QraunFCrnqsHrteLXdixHLVOB26_JmeTOrptrlfPTEMSi-eCHVkMXOsYO6UgTpX3wlp-z1fb02j
-- theguardian.com: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-JB6mJYW01w6TOZjg9Esb7o842NILMbhjWktYzzcPmn5-Q7Jy9WU3-cL8aiPx2ZPXFr7T4SOY7vdTEvMK5QhHn1EEaPnlo2W1NYGuC4sYaknau1J2hYN0ZyRXbZZyYVUgXG_Rf08BrUvXk6Ol83hXnOeDnQo3wztPZxnb9e2ojEdyPS9X
-- thecollegeinvestor.com: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTFuZ13TdVS58q-5Lewo-uUpPVbmL6CxZVUD3tj4EZMXan77LMe8mABT0n3qTg1ehNHJYT8TwdzxdD73Gpgv6mD4nIRkW3bXxzyH9kU64cHtQ55eOasJToqMPMgvK40T8FdG4JfTiLTS35jvGbTDytMKkSg_5f7XaDQ8w4SZjIgH5FY4KIuQ==
-- google.com: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElmGRuDWNr_8jOflo2k8mZ4VWGG7CoiPYdbH7EgayR4ez46RUScyl024eMCNHtCT9eXk5uyrStYJrPdVyL1Qi_tYm-K0DP4-D5ggENKjzcro4oT8kcSnmVdPchCAbHZuk5za_L5rX3ne3M39bWn7jgBh-KABBaeHCCvks3YPDGJMjB-MZOa0Sy6xpxer9FrqKd66rrrDz-UzlwurXQh8HFKWws
-- casrai.org: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWaWcNsSNgz7fYu-7-LEF5Abh3lbVk4tugf9MxALVkCAvPAfqN1rXwciCr92vfGQ5dqIWvEuawgNLnMYPIGmQ96Y-3Hdx2ydNLJzLii4_ThWAW72AAduN0-FzOQ66ZtBMaCwalOwwVNWA-DOHCzs0I4RpyuZUzvt7fTZYwC6zAXoZTDMj0yyNQbMEETjqsL4pj0SqO
+- cna.com.tw: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXfhzy_xbsQGXD_Sg_zN6RxlA7D8_ENwamhvF5DJaahJl8a_kKsRRzVTeUAm9v0QlFJ8K-RZzk8kT2ZiFp9HPBhxRlshpXSgCNjvIUmEG9UGwZnGkv_EJ0Jf3V-dZTSlNVd62ay5Ut
+- techcrunch.com: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwMQJYRNC_Rku8u1ikBA-S6xQ25L4aXyw6gsi9fA4hti4Wq_6Zv396QL5gDAee0C0rE_1muK-ean8X_LAB8SBnBHtDXbn_tEzepDoHt7ufrAPErPqkFv8A2_mo6Pigtp4WreOh5ktFZzkAYtgQPqRMf7S2QzF-EvZW6rXhXMo8_804vVyz6PL2ZublLoecqanCvyvQoJXKWjGNahi4
+- techcrunch.com: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSj-Y5mTD84m3x3RVK1FvFd6ZXGVasJg4-O9GDk__u_kYbqJsJQjK4KLtcGcb8SM9XqF4xDJYs4UoOmGh03nHi6Bf4TwbNixPr3PGfzUGZJzTWhC9ZiGg_9N4zL3wTrWSIyOnzS1a3NrWq60MavaJIZ777l_801TSn7QnnsiI8O7TmUQQcUaJmpktgUQNm0UaGVZVMBw==
+- cna.com.tw: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGT96ONqAtmsgHwHurtngWXW7qZcoWdcoDN28tcW-D2f1YVBBl3IeMYSpj5bBL-d5h-FJf3_Qd7Dtg1lOr74UH3zefOn7d07i7GmZm1yaPWxDNdwNANd5SvqGX-9jZmsi9VQu4Zg1lUwg==
+- cna.com.tw: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaZkG1_dwz3cvx6Mk2-jYjIPWITQH3D88EK8Er_4FjDE_MtOtgnwFtyzitrUSUv9h9NbR5cmirnG5isHcWvQ3aD2F_T6CTjJIqg3UCyDR7qg3buRzfYnDSJN6QC3T6sd2-TkwMuybboQ==
+- cna.com.tw: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFz_4Z31l_eRI7Zey3QGmf-10uZkqM5xT7U1IZ50MuEFK9RQ9hb9iz3O5Tl1wkuTijqSRyehWkvK-ynU0v7BSXpxWysX7yoizIrrmmE_0ghaEC3WxiIXBZulIdHe_CWIYfi3rBh5Nv4
+- cna.com.tw: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4IbcHcRdykteoTRPmA8XVuEY0RNsEtvaqF06fJDkYaaeGmZHdGgcjTKmb3w71J6OUy_FaNH7sl8wV_svmO-OLwM7cBqyanF0Ijry5NQzhqyV2qGzxUGgCGBQqkopzUSpZR1JcO4hx
+- kriptofoni.com: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPJhuIXEZsdb4r1XLim7h_Plc67u5ICZXa6yEm46N7yyV_e98YPi4a12X4A3-q_xlYHyXyTi2aes4xKiO5-ZZY3WMZ8aYHgwioV4B04AgGyyqEKnaiNndtA_WoV67CtGPx8r3-EQkJRoeml7qUg4ZVg4qwZ9xV8oq8jlEd
+- whitehouse.gov: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGX6rhpQXuwHuaG9IR3yoqZ-9JAA76zZ_xAMHK659NB4-w4ksez3dWOj5fL0LPFbVT-hoW2zus_IWkm5evCC0DGDiVKgZy20d7HCuNbJKVq4Ipqo_7mer_Vz0Ax_Y3levd9H7M149d4lbel2JLv340fi3xUmy-_qf1HBQH3mPvMnipxGC0xFBmd-F6SWMNJMH6oMtgp82BO0iyQM7sdags=
+- whitehouse.gov: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGX6rhpQXuwHuaG9IR3yoqZ-9JAA76zZ_xAMHK659NB4-w4ksez3dWOj5fL0LPFbVT-hoW2zus_IWkm5evCC0DGDiVKgZy20d7HCuNbJKVq4Ipqo_7mer_Vz0Ax_Y3levd9H7M149d4lbel2JLv340fi3xUmy-_qf1HBQH3mPvMnipxGC0xFBmd-F6SWMNJMH6oMtgp82BO0iyQM7sdags=
+- cna.com.tw: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyIDJgNOX6wmF0RAIWrGCi9HV06T0x-jI4aMJSM8pJJ-bZalHaY9CYnMni8ixR8Kt7ukoz_RVda9u3BeT2hBMUrABxYiUQpyquiRaSl5Bl9dsbPIRyQbVXhVIRhQkZz4Q_lMcYEFDW
+- theguardian.com: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4BUdKDtV9t-laJe88yclbLk1N-Nr9TEB8O9_PGmCXNuZkIyYIHr3X8d4yXBeP2zKdR6l7fey6b8fTjvvuPsWnKsrfQTqMKZ9pkoBIL7B5qQJAuL0PZkXAFHg6q5MlUd_Jz7mYhwgszVQLyrmnkEsNJzgsjE2NIXcYRApib33kFUNohZ4=
+- explainx.ai: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXqmRggvDrOOIe74AJ32PA5WyHibq_2uCK7SPCzFrIkaXWSqgeONxiPOcJsvdgZFuUKba6pVukkRjvUU7uHwo33ZtHI1UIJYyXyCjJEvg70zsB4pDqG_mCnbAQy9du-TpQtaGdujDS4HBj_qP8_kxHRJrqLMJrBeEXZDEtx6ZQGKiPCjxKzkomRicEAv4vzn4Hd2y9
+- casrai.org: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5rFwWndJjgPizsUANw1gDwbjBu6KuhsXN-Ck2PkhfCPrbVqDq300awY_l4AMhG0yMZ3T7EVDl4CbiTpMTjxpTngL4op7jWPNQO2aqjBdfKy4R6-BKGxdokuIkcvBzYlIsJo056vVfd2PyRK1Jkty8tSyUmdHGAEBKYUvlitpxTI-8QQAvd_GIZlOfiRZFLYIvkSo=
+- techcrunch.com: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0Dv-VUahzhMIFG5zK8F3QuAHjRiLUwHgPlWAUJogDeottvP7BVs2apdMJjCodzugGAg_PpJ0dYzkI5p2buOllPcpPAXkOPUpTOr8eTzmtwgoMkVBrdnBiTQzXfOMtYKerC5pSODdnAZM8k8LDOsGW_3JtFgzGLyOgnNP0YKDIHr1o_jq461DNTONmGKN9yZzfGR68pkPydZgbhuSY-OcNK_q31Z4_P0HqdQ==
+- taipeitimes.com: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7Rg7opSKyVDmP53Ewc_OFrUItibFipbG6BYvqTr0C6GV6HvJ2lZmrorwyLSFxirCfBAEDdiQsyAr_auDyVcQDXeuWOFv98O8E5cTVIYCNtWKqcnhjlNKrEdThEXeq63FOo-uZPMncDIjFLvNa1LpNlomjZVEa0z0Kgg==
 
 ## 貼文文案
 
-今天 AI 圈又有重大變革！OpenAI 不僅發表了全新的 GPT-6.3 Astra 旗艦模型，還宣布正式下架 Custom GPTs，硬體發表也確定延期。同時，美國晶片進口衝上新高、政府也開始強力管控資安風險！
+AI 代理大戰全面開打，未來兩年你準備好了嗎？今天 AI 圈 8 則最新要聞懶人包：
 
-今天 8 則 AI 大事懶人包：
-① OpenAI 發表全新 GPT-6.3 Astra 模型
-② ChatGPT 正式下架 Custom GPTs
-③ OpenAI 首款 AI 硬體延至 2027 年
-④ 美國 10 月半導體進口額創歷史新高
-⑤ 美國擬擴大管制 AI 資料中心硬體
-⑥ 川普簽署國家安全備忘錄防超智慧攻擊
-⑦ 美參議員要求調查 Google 是否在學校強推 AI
-⑧ Google 推出首款 AI Agent 指令資安防毒工具
+① AI 幫手大戰開打！Claude Duet 正式上線
+② Anthropic 創辦人豪捐股票給全美兒童
+③ 控訴開發自主武器，Google 資深工程師辭職
+④ 台灣推智慧國家計畫，砸千億美元建算力
+⑤ 川普簽署安保指令，嚴防超級 AI 資安漏洞
+⑥ 全美教師工會連署，要求即刻凍結前沿 AI
+⑦ 噪音太吵！SpaceX 幫 xAI 蓋六層樓隔音牆
+⑧ 預測：AI 有五成機率在 2028 年超越頂尖人類
 
-你最期待全新的 GPT-6.3 還是看好台灣晶片供應鏈呢？歡迎留言討論！
+你最期待個人 AI 代理幫你處理什麼生活雜事？歡迎留言分享！
 
-#AI新聞 #OpenAI #GPT63 #半導體 #科技趨勢
+#AI新聞 #Claude #智慧國家 #科技趨勢 #人工智慧
